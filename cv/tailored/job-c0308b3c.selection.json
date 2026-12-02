@@ -1,0 +1,54 @@
+{
+  "job_id": "job-c0308b3c",
+  "summary": "Desarrollador .NET que entrega proyectos para clientes con C#, ASP.NET Core, Entity Framework Core, SQL Server y Azure. Construyó desde cero un microservicio de búsqueda en .NET, diseñó un monolito modular con arquitectura limpia y aplica TDD estricto con xUnit y Testcontainers sobre SQL Server. Despliega en Azure con Bicep y pipelines de Azure DevOps (CI/CD) con validación de PR, gitleaks y escaneo de dependencias. Trabaja con code reviews, Git y flujos de desarrollo asistidos por IA con revisión humana.",
+  "experience": {
+    "bertoni-solutions": [
+      { "ids": ["proquinorte-search-microservice"], "text": "Construí desde cero un microservicio de búsqueda en .NET sobre Meilisearch, con estrategias de coincidencia, reglas de ranking, sugerencias de autocompletado y autenticación con certificado de cliente (mTLS) entre la tienda y la API de búsqueda." },
+      { "ids": ["proquinorte-search-api-standards"], "text": "Agregué un endpoint de estado del índice, una respuesta de API estandarizada con manejo centralizado de excepciones y caché de salida por tienda para el autocompletado de productos." },
+      { "ids": ["proquinorte-search-p95-latency"], "text": "Reduje la latencia P95 de búsqueda de ~1.6 s a ~150 ms en términos de búsqueda amplios." },
+      { "ids": ["nexo-modular-monolith"] },
+      { "ids": ["nexo-strict-tdd"] },
+      { "ids": ["nexo-azure-container-apps"] },
+      { "ids": ["proquinorte-azure-pipelines"], "text": "Construí pipelines de Azure DevOps: validación y what-if de Bicep en pull requests, CD con ambientes QA/PROD y aprobaciones, validación de pull requests para la tienda, y pipelines para el servicio de búsqueda y las Functions." },
+      { "ids": ["nexo-b2b-platform"] },
+      { "ids": ["boyles-clean-architecture-tests"] }
+    ],
+    "freelance-ecommerce": [
+      { "ids": ["pulso-headless-ecommerce"] }
+    ],
+    "cloud-store": [
+      { "ids": ["cloudstore-invoicing-app"], "text": "Mantuve y amplié una aplicación de facturación construida con ASP.NET MVC y VB.NET." },
+      { "ids": ["cloudstore-bsale-integration"], "text": "Integré SQL Server con la API de Bsale para automatizar la emisión de facturas y reducir el ingreso manual de datos. Validé las APIs con Postman dentro de un flujo de trabajo Scrum." }
+    ],
+    "komatsu-mitsui": [
+      { "ids": ["komatsu-power-apps-migration"], "text": "Migré una aplicación de registro de horas de Power Apps a una solución propia en .NET y SQL Server." },
+      { "ids": ["komatsu-react-migration"], "text": "Participé en la migración de una aplicación de planificación de actividades de ASP.NET MVC a React y una API REST en .NET." },
+      { "ids": ["komatsu-sql-optimization"], "text": "Optimicé esquemas de SQL Server para mejorar la integridad de los datos y el rendimiento de los reportes internos." }
+    ],
+    "maquinarias-glory": [
+      { "ids": ["glory-react-quotations"], "text": "Desarrollé funcionalidades en React para la generación automática de cotizaciones y mantuve el sitio web de la empresa con WordPress." }
+    ]
+  },
+  "projects": {
+    "personal-finance-app": [
+      { "ids": ["pfa-architecture-spec-driven"] },
+      { "ids": ["pfa-strict-tdd"] }
+    ]
+  },
+  "education": {
+    "unmsm": [
+      { "ids": ["unmsm-top-10"], "text": "Entre los 10 primeros puestos de la Facultad de Ingeniería de Sistemas e Informática." },
+      { "ids": ["unmsm-eneisoft-hackathon"], "text": "Segundo puesto en el Hackathon Eneisoft con una plataforma educativa." },
+      { "ids": ["unmsm-pronabec-scholarship"], "text": "Becario de la Beca de Continuidad de Estudios de Educación Superior de PRONABEC." }
+    ]
+  },
+  "skills": [
+    { "label": "Backend", "details": ["C#", ".NET", "ASP.NET Core", "Entity Framework Core", "REST APIs and integrations"] },
+    { "label": "Data", "details": ["SQL Server", "PostgreSQL", "SQLite", "relational data modeling"] },
+    { "label": "Cloud and delivery", "details": ["Azure", "Azure DevOps", "CI/CD", "Git", "Bicep", "Docker", "GitHub Actions"] },
+    { "label": "Quality", "details": ["xUnit", "Testcontainers", "code reviews", "Clean Architecture", "Playwright", "Vitest"] },
+    { "label": "Frontend", "details": ["Angular", "React", "Next.js", "TypeScript", "JavaScript", "HTML", "CSS"] },
+    { "label": "AI-assisted development", "details": ["Claude Code", "Codex", "agent workflows", "specification-driven development"] },
+    { "label": "Languages", "details": ["Spanish - Native", "English - B2"] }
+  ]
+}
