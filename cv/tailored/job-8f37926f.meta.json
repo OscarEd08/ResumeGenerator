@@ -1,0 +1,23 @@
+{
+  "id": "job-8f37926f",
+  "file_name": "Oscar_Pairazaman_CV_Sermaluc-Peru.pdf",
+  "title": "Desarrollador Fullstack (.NET & Next.js)",
+  "company": "Sermaluc Perú",
+  "market": "peru",
+  "language": "es",
+  "generated_at": "2026-12-02",
+  "pages": 2,
+  "covered": [
+    "dotnet",
+    "nextjs",
+    "clean-architecture",
+    "csharp",
+    "react",
+    "tdd"
+  ],
+  "missing": [
+    "aws",
+    "microservices",
+    "mongodb"
+  ]
+}
