@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-08T00:11:15Z",
+  "generated_at": "2026-12-08T22:11:11Z",
   "sources": [
     {
       "name": "linkedin",
-      "count": 39,
+      "count": 45,
       "error": "response status code 429 (blocked: use a proxy)"
     },
     {
       "name": "indeed",
-      "count": 27
+      "count": 36
     },
     {
       "name": "google",
@@ -17,11 +17,11 @@
     },
     {
       "name": "remotive",
-      "count": 56
+      "count": 60
     },
     {
       "name": "remoteok",
-      "count": 99
+      "count": 100
     },
     {
       "name": "himalayas",
@@ -29,6 +29,46 @@
     }
   ],
   "jobs": [
+    {
+      "id": "job-8e8a09ff",
+      "title": "Senior Full Stack Developer (.NET + Angular)",
+      "company": "EX Squared LATAM",
+      "location": "Mexico City, Mexico",
+      "remote": false,
+      "work_mode": "unknown",
+      "relocation": false,
+      "country": "MX",
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4500057556",
+      "source": "linkedin",
+      "attribution": null,
+      "posted_at": "2026-12-08",
+      "expires_at": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "description": "EX Squared LATAM partners with leading organizations to connect talented professionals with career opportunities across the region.\nOur client is a leading global organization in professional services and consulting, supporting initiatives across technology, risk, compliance, and business transformation.\nThis is a direct-hire opportunity. The selected professional will be hired directly by our client under local payroll in Mexico. EX Squared LATAM acts as the recruitment partner for this position.\nRole Overview\nWe are seeking a\nSenior Full Stack .NET Developer\nto join our client’s internal team in Mexico. This opportunity offers an indefinite employment contract, advanced English communication, and opportunities for internal growth.\nLocation\nMexico City or Guadalajara\nwith office attendance\n2–3 days per week\n.\nContract Duration\nIndefinite employment contract, with 100% local payroll and an exclusive employment arrangement.\nLanguage Requirement\nAdvanced English\nWhat you’ll do\nDevelop applications using Angular 14+, Microsoft .NET, and JavaScript, with SQL/NoSQL databases in Azure and on-premises environments.\nDesign database schemas and develop stored procedures in Microsoft SQL Server.\nPerform unit testing and troubleshoot applications built with ASP.NET, .NET, C#, JavaScript, web services, and SQL Server.\nFollow established development practices using Scrum and Test-Driven Development (TDD).\nAnalyze business requirements, assess technical feasibility, and provide development estimates.\nCreate technical documentation using Visio, PowerPoint, and Microsoft Office.\nWhat you’ll bring\n5+ years of experience with\nASP.NET Core, ASP.NET Web API, RESTful APIs\n, and Inversion of Control (IoC) containers.\n3+ years developing\nAngular 14+\ncomponents and services.\nStrong\nTypeScript and JavaScript\nskills.\n1+ year of development experience in Microsoft Azure cloud environments.\nStrong understanding of responsive web application development.\nWorking knowledge of design patterns, SOLID principles, data structures, and algorithms.\nStrong logical thinking and analytical skills.\nUnderstanding of the Software Development Life Cycle (SDLC) and Agile methodologies.\nUnderstanding of DevOps, Site Reliability Engineering (SRE), and CI/CD automation technologies.\nA bachelor’s degree in engineering, computer science, information systems, or a related field from an accredited institution.\nCompensation and Benefits\nCareer growth opportunities.\nMeal/grocery vouchers.\nSavings fund.\nFinancial support for courses and professional certifications.\nRemote-work allowance, when applicable.",
+      "score": 95,
+      "zone": "apply",
+      "matched": [
+        "angular",
+        "dotnet",
+        "aspnet-core",
+        "azure",
+        "ci-cd",
+        "csharp",
+        "javascript",
+        "rest-api",
+        "sql-server",
+        "tdd",
+        "typescript"
+      ],
+      "missing": [],
+      "reasons": [
+        "Coincidencia fuerte de stack: .NET, Angular, Azure, TypeScript",
+        "Cobertura de palabras clave: 93%"
+      ],
+      "market": "abroad"
+    },
     {
       "id": "job-831e2f9c",
       "title": "Sr. Engineer, Fullstack Dev (.Net, Angular)",
@@ -1898,6 +1938,134 @@
       "market": "abroad"
     },
     {
+      "id": "job-ebb780da",
+      "title": "Full Stack Engineer",
+      "company": "Solvo Global Careers",
+      "location": "Bogota, D.C., Capital District, Colombia",
+      "remote": false,
+      "work_mode": "unknown",
+      "relocation": false,
+      "country": "CO",
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4494893599",
+      "source": "linkedin",
+      "attribution": null,
+      "posted_at": "2026-12-08",
+      "expires_at": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "description": "Mid - Application Developer.\nAbout the Role\nWe are looking for an\nApplication Developer\nto join our growing engineering team and contribute to the development of modern, scalable web applications. In this role, you will work across the full technology stack, building robust backend services with\nC#/.NET\nand dynamic user interfaces with\nAngular\n.\nYou will leverage our proprietary RAiCE Framework and internal development platform to rapidly design, prototype, and deliver production-ready solutions used by real customers. This is an excellent opportunity for an early-career developer who enjoys solving technical challenges, learning from experienced engineers, and expanding their expertise in full-stack application development.\nWhat You'll Do\nApplication Development\nDesign, develop, test, and maintain web applications using:\nC# / ASP.NET Core (Razor Pages)\nAngular\nBuild and enhance internal business applications and development tools.\nUtilize the\nRAiCE Framework\nto accelerate application delivery and deployment.\nDevelop clean, scalable, and reusable code that meets business requirements.\nArchitecture & Data Management\nBuild and maintain data access layers using\nEntity Framework\n.\nWork within a structured\nn-tier architecture\n, including:\nPresentation Layer\nBusiness Logic Layer\nData Access Layer\nDevelop and optimize SQL queries and database interactions.\nContribute to system design decisions that support scalability, maintainability, and performance.\nCollaboration & Software Quality\nPartner with Product Owners, Designers, and fellow Engineers to transform business requirements into technical solutions.\nParticipate in code reviews and contribute to engineering best practices.\nTroubleshoot, debug, and resolve issues across the application stack.\nWrite well-documented, testable, and maintainable code.\nActively participate in Agile ceremonies, including sprint planning, stand-ups, and retrospectives.\nRequired Qualifications\nTechnical Skills\nExperience developing applications with\nC# and .NET\n.\nHands-on experience with\nASP.NET Core (Razor Pages)\n.\nExperience building frontend applications with\nAngular\n.\nExperience using\nEntity Framework\n.\nWorking knowledge of\nSQL\nand relational databases.\nUnderstanding of\nn-tier architecture\nand software design principles.\nExperience with\nGit\nand modern version control workflows.\nFamiliarity with AI-assisted development tools such as\nGitHub Copilot\nor\nClaude Code\n.\nProfessional Experience\n1-3 years of professional software development experience\nor equivalent project-based experience.\nStrong analytical and problem-solving skills.\nSelf-motivated learner with a passion for software engineering and continuous improvement.\nStrong communication and collaboration skills.\nWhat We're Looking For.\n✅ C# / .NET Development.\n✅ ASP.NET Core (Razor Pages).\n✅ Angular.\n✅ Entity Framework.\n✅ SQL & Relational Databases.\n✅ Git & Version Control.\n✅ Understanding of N-Tier Architecture.\n✅ Experience with GitHub Copilot or Claude Code.\n✅ 1-4 Years of Software Development Experience.",
+      "score": 83,
+      "zone": "review",
+      "matched": [
+        "angular",
+        "aspnet-core",
+        "csharp",
+        "dotnet",
+        "entity-framework",
+        "git"
+      ],
+      "missing": [],
+      "reasons": [
+        "Coincidencia fuerte de stack: .NET, Angular, ASP.NET Core, C#",
+        "Cobertura de palabras clave: 89%"
+      ],
+      "market": "abroad"
+    },
+    {
+      "id": "job-28280f5c",
+      "title": "MID-LEVEL SOFTWARE DEVELOPER – ANGULAR & .NET - 36462",
+      "company": "EngRadar",
+      "location": "Campinas, São Paulo, Brazil",
+      "remote": false,
+      "work_mode": "unknown",
+      "relocation": false,
+      "country": "BR",
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4499805467",
+      "source": "linkedin",
+      "attribution": null,
+      "posted_at": "2026-12-08",
+      "expires_at": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "description": "",
+      "score": 83,
+      "zone": "review",
+      "matched": [
+        "angular",
+        "dotnet"
+      ],
+      "missing": [],
+      "reasons": [
+        "Coincidencia fuerte de stack: .NET, Angular",
+        "Cobertura de palabras clave: 98%"
+      ],
+      "market": "abroad"
+    },
+    {
+      "id": "job-6503676f",
+      "title": "MID-LEVEL SOFTWARE DEVELOPER – ANGULAR & .NET - 36462",
+      "company": "Bosch Brasil",
+      "location": "Campinas, São Paulo, Brazil",
+      "remote": false,
+      "work_mode": "unknown",
+      "relocation": false,
+      "country": "BR",
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4498647689",
+      "source": "linkedin",
+      "attribution": null,
+      "posted_at": "2026-12-07",
+      "expires_at": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "description": "",
+      "score": 83,
+      "zone": "review",
+      "matched": [
+        "angular",
+        "dotnet"
+      ],
+      "missing": [],
+      "reasons": [
+        "Coincidencia fuerte de stack: .NET, Angular",
+        "Cobertura de palabras clave: 98%"
+      ],
+      "market": "abroad"
+    },
+    {
+      "id": "job-f94cead8",
+      "title": "Tech Lead (.NET / Angular), Brazil",
+      "company": "CI&T",
+      "location": "Brazil",
+      "remote": false,
+      "work_mode": "unknown",
+      "relocation": false,
+      "country": "BR",
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4475005481",
+      "source": "linkedin",
+      "attribution": null,
+      "posted_at": "2026-12-07",
+      "expires_at": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "description": "",
+      "score": 83,
+      "zone": "review",
+      "matched": [
+        "angular",
+        "dotnet"
+      ],
+      "missing": [],
+      "reasons": [
+        "Coincidencia fuerte de stack: .NET, Angular",
+        "Cobertura de palabras clave: 98%"
+      ],
+      "market": "abroad"
+    },
+    {
       "id": "job-75e0ad9d",
       "title": ".NET Fullstack Developer - Senior Associate - EY Global Delivery Services",
       "company": "EY",
@@ -2281,6 +2449,75 @@
       "market": "abroad"
     },
     {
+      "id": "job-855c0b88",
+      "title": "Full Stack Engineer (React / TypeScript & .NET / C#)",
+      "company": "First Factory",
+      "location": "Heredia, Heredia, Costa Rica",
+      "remote": false,
+      "work_mode": "unknown",
+      "relocation": false,
+      "country": null,
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4498672016",
+      "source": "linkedin",
+      "attribution": null,
+      "posted_at": "2026-12-08",
+      "expires_at": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "description": "",
+      "score": 82,
+      "zone": "review",
+      "matched": [
+        "csharp",
+        "dotnet",
+        "react",
+        "typescript"
+      ],
+      "missing": [],
+      "reasons": [
+        "Coincidencia fuerte de stack: .NET, TypeScript, React, C#",
+        "Cobertura de palabras clave: 93%"
+      ],
+      "market": "abroad"
+    },
+    {
+      "id": "job-a874f990",
+      "title": "Fullstack Junior Developer",
+      "company": "EY",
+      "location": "Lima Metropolitan Area",
+      "remote": false,
+      "work_mode": "unknown",
+      "relocation": false,
+      "country": "PE",
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4464820496",
+      "source": "linkedin",
+      "attribution": null,
+      "posted_at": "2026-12-07",
+      "expires_at": null,
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-08",
+      "description": "Fullstack Jr Developer:\nEn EY nos encontramos en búsqueda de nuevos profesionales que deseen construir un mejor mundo de negocios, desarrollar su talento y crecer con nosotros. Somos una Firma global con experiencia en más de 150 países y un equipo de más de 212,000 profesionales alrededor del mundo, brindando servicio a las empresas Top de diversas industrias.\nFormación Académica\n: Estudiantes a partir de 8vo ciclo o egresados de las carreras de Ingeniería de la Información, Ingeniería de Sistemas, Ingeniería Informática, Ingeniería de Software, Ingeniería Mecatrónica, Ciencias de la Computación o afines.\nRequisitos:\nExperiencia de 6 meses en desarrollo web.\nExperiencia laboral o académica utilizando C# y .NET para el Backend.\nExperiencia laboral o académica utilizando Angular y React para el Frontend.\nExperiencia utilizando Metodologías ágiles (Scrum)\nInglés Avanzado\nResponsabilidades:\nApoyar en la construcción de aplicaciones web usando .NET Framework (C#), y Angular.\nParticipar en el diseño, construcción e implementación de plataformas tecnológicas en la nube de Azure.\nParticipar en proyectos usando metodologías ágiles (Scrum).\nColaborar en proyectos internacionales de transformación digital con otras oficinas de EY.\nCompetencias:\nDisposición para el aprendizaje continuo\nMultitasking: capacidad de ejecutar varias tareas a la vez\nTrabajo con equipos locales e internacionales en inglés\nProactividad",
+      "score": 82,
+      "zone": "review",
+      "matched": [
+        "angular",
+        "azure",
+        "csharp",
+        "dotnet",
+        "react"
+      ],
+      "missing": [],
+      "reasons": [
+        "Coincidencia fuerte de stack: Azure, .NET, Angular, React",
+        "Puesto en Perú",
+        "Puesto junior, por debajo del nivel actual",
+        "La oferta trae pocos detalles técnicos"
+      ],
+      "market": "peru"
+    },
+    {
       "id": "job-bfc2d02e",
       "title": "Desenvolvedor(a) Backend Sênior (.NET)",
       "company": "Jobgether",
@@ -2462,40 +2699,35 @@
       "market": "abroad"
     },
     {
-      "id": "job-a874f990",
-      "title": "Fullstack Junior Developer",
-      "company": "EY",
-      "location": "Lima Metropolitan Area",
+      "id": "job-f807c255",
+      "title": "Senior Backend Engineer (C#/.NET)",
+      "company": "TurnKey Tech Staffing",
+      "location": "Brazil",
       "remote": false,
       "work_mode": "unknown",
       "relocation": false,
-      "country": "PE",
+      "country": "BR",
       "salary": null,
-      "url": "https://www.linkedin.com/jobs/view/4464820496",
+      "url": "https://www.linkedin.com/jobs/view/4499840072",
       "source": "linkedin",
       "attribution": null,
-      "posted_at": "2026-11-15",
+      "posted_at": "2026-12-08",
       "expires_at": null,
-      "first_seen": "2026-11-16",
+      "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "description": "Fullstack Jr Developer:\nEn EY nos encontramos en búsqueda de nuevos profesionales que deseen construir un mejor mundo de negocios, desarrollar su talento y crecer con nosotros. Somos una Firma global con experiencia en más de 150 países y un equipo de más de 212,000 profesionales alrededor del mundo, brindando servicio a las empresas Top de diversas industrias.\nFormación Académica\n: Estudiantes a partir de 8vo ciclo o egresados de las carreras de Ingeniería de la Información, Ingeniería de Sistemas, Ingeniería Informática, Ingeniería de Software, Ingeniería Mecatrónica, Ciencias de la Computación o afines.\nRequisitos:\nExperiencia de 6 meses en desarrollo web.\nExperiencia laboral o académica utilizando C# y .NET para el Backend.\nExperiencia laboral o académica utilizando Angular y React para el Frontend.\nExperiencia utilizando Metodologías ágiles (Scrum)\nInglés Avanzado\nResponsabilidades:\nApoyar en la construcción de aplicaciones web usando .NET Framework (C#), y Angular.\nParticipar en el diseño, construcción e implementación de plataformas tecnológicas en la nube de Azure.\nParticipar en proyectos usando metodologías ágiles (Scrum).\nColaborar en proyectos internacionales de transformación digital con otras oficinas de EY.\nCompetencias:\nDisposición para el aprendizaje continuo\nMultitasking: capacidad de ejecutar varias tareas a la vez\nTrabajo con equipos locales e internacionales en inglés\nProactividad",
-      "score": 82,
+      "description": "",
+      "score": 81,
       "zone": "review",
       "matched": [
-        "angular",
-        "azure",
         "csharp",
-        "dotnet",
-        "react"
+        "dotnet"
       ],
       "missing": [],
       "reasons": [
-        "Coincidencia fuerte de stack: Azure, .NET, Angular, React",
-        "Puesto en Perú",
-        "Puesto junior, por debajo del nivel actual",
-        "La oferta trae pocos detalles técnicos"
+        "Coincidencia fuerte de stack: .NET, C#",
+        "Cobertura de palabras clave: 92%"
       ],
-      "market": "peru"
+      "market": "abroad"
     },
     {
       "id": "job-cb0104be",
@@ -2537,37 +2769,6 @@
         "Falta: NUnit"
       ],
       "market": "peru"
-    },
-    {
-      "id": "job-f629c0e4",
-      "title": ".NET (C#) Senior Software Development Engineer",
-      "company": "Delinea",
-      "location": "Mexico City, Mexico",
-      "remote": false,
-      "work_mode": "unknown",
-      "relocation": false,
-      "country": "MX",
-      "salary": null,
-      "url": "https://www.linkedin.com/jobs/view/4456090061",
-      "source": "linkedin",
-      "attribution": null,
-      "posted_at": "2026-12-06",
-      "expires_at": null,
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-08",
-      "description": "",
-      "score": 81,
-      "zone": "review",
-      "matched": [
-        "csharp",
-        "dotnet"
-      ],
-      "missing": [],
-      "reasons": [
-        "Coincidencia fuerte de stack: .NET, C#",
-        "Cobertura de palabras clave: 92%"
-      ],
-      "market": "abroad"
     },
     {
       "id": "job-b25b6082",
@@ -5372,6 +5573,48 @@
       "market": "abroad"
     },
     {
+      "id": "job-914514e0",
+      "title": "Senior Developer, .NET/C#, Penguin Random House (Open to Remote)",
+      "company": "Penguin Random House",
+      "location": "New York, NY, USA",
+      "remote": true,
+      "work_mode": "remote",
+      "relocation": false,
+      "country": "US",
+      "salary": {
+        "min": 130000.0,
+        "max": 150000.0,
+        "currency": "USD",
+        "period": "yearly"
+      },
+      "url": "https://www.indeed.com/viewjob?jk=14145c0a027e011a",
+      "source": "indeed",
+      "attribution": null,
+      "posted_at": "2026-12-08",
+      "expires_at": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "description": "Company Description\nPenguin Random House is the leading adult and children's publishing house in North America, the United Kingdom and many other regions around the world. In publishing the best books in every genre and subject for all ages, we are committed to quality, excellence in execution, and innovation throughout the entire publishing process: editorial, design, marketing, publicity, sales, production, and distribution. Our vibrant and diverse international community of nearly 300 publishing brands and imprints include Ballantine Bantam Dell, Berkley, Clarkson Potter, Crown, DK, Doubleday, Dutton, Grosset & Dunlap, Little Golden Books, Knopf, Modern Library, Pantheon, Penguin Books, Penguin Press, Penguin Random House Audio, Penguin Young Readers, Portfolio, Puffin, Putnam, Random House, Random House Children's Books, Riverhead, Ten Speed Press, Viking, and Vintage, among others. More information can be found at http://www.penguinrandomhouse.com/.\nPenguin Random House values the array of talents and perspectives that a diverse workforce brings. All qualified applicants will receive consideration for employment without regard to race, national origin, religion, age, color, sex, sexual orientation, gender identity, disability, or protected veteran status.\nJob Description\nPenguin Random House is seeking a Senior Developer, .NET/C# to join our Global Data Solutions team. We are looking for a hands-on full-stack developer who can help maintain, enhance, and modernize a portfolio of web applications that support important finance, customer service, account onboarding, and operational workflows.\nThis role combines C#/.NET development, SQL Server, Angular, Microsoft Azure, enterprise integrations, and complex business logic. The successful candidate will work across both established applications and newer solutions, moving comfortably between the front end, backend services, and data layer while learning the business processes the applications support.\nAs a key member of our team, the Senior Developer will support existing applications while also designing and building new features and solutions in response to evolving business needs. This includes working directly with stakeholders to understand requirements, recommending practical technical approaches, developing and testing applications, supporting deployments, and troubleshooting production issues.\nThis is a production development role with a meaningful maintenance and modernization component. We do not expect candidates to have used every technology in our environment; we are looking for strong .NET, SQL, and front-end fundamentals, sound engineering judgment, and the ability to learn unfamiliar systems quickly.\nWe are eager to welcome a practical, collaborative developer who enjoys understanding how existing systems work and improving them over time. The ideal candidate is comfortable working in mature codebases, can balance feature delivery with maintainability and technical improvement, and communicates effectively with both technical colleagues and business partners.\nQualifications\nRequired Experience:\n5+ years of professional software development experience, including strong hands-on experience with C#/.NET and full-stack web application development. Candidates should also have practical experience in the following areas:\nExperience building, maintaining, and supporting production web applications using C#/.NET and ASP.NET Core\nStrong SQL Server and T-SQL skills, including writing queries and stored procedures and designing schemas\nStrong professional experience with Angular or a comparable modern front-end framework, including building forms, consuming APIs, and supporting complex business workflows\nExperience developing and consuming REST APIs and integrating applications with third-party or enterprise services\nExperience building, deploying, or supporting applications in a cloud environment, preferably Microsoft Azure\nExperience with Git-based development…",
+      "score": 68,
+      "zone": "low",
+      "matched": [
+        "csharp",
+        "dotnet",
+        "angular",
+        "aspnet-core",
+        "azure",
+        "git",
+        "rest-api",
+        "sql-server"
+      ],
+      "missing": [],
+      "reasons": [
+        "Coincidencia fuerte de stack: .NET, C#, Azure, Angular",
+        "Remoto pero restringido: New York, NY, USA"
+      ],
+      "market": "abroad"
+    },
+    {
       "id": "job-b8c19dba",
       "title": "Software Engineer, AI-Native",
       "company": "Libra Solutions",
@@ -5826,6 +6069,48 @@
         "Coincidencia parcial de stack: Azure, .NET, TypeScript, Angular",
         "Puesto remoto abierto al extranjero",
         "Falta: AWS, Google Cloud, Go"
+      ],
+      "market": "abroad"
+    },
+    {
+      "id": "job-0f34b2dc",
+      "title": "Senior Full Stack .NET Developer – SQL Server",
+      "company": "Skywalk Global",
+      "location": "IA, USA",
+      "remote": true,
+      "work_mode": "remote",
+      "relocation": false,
+      "country": "US",
+      "salary": null,
+      "url": "https://www.indeed.com/viewjob?jk=d73aa337548aab33",
+      "source": "indeed",
+      "attribution": null,
+      "posted_at": "2026-12-08",
+      "expires_at": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "description": "Job Summary\nPosition Overview\nDOM DoIT is seeking a Senior Full Stack .NET Developer with a heavy SQL Server focus to support, maintain, and enhance mission-critical applications used across statewide programs.\nThis is a hands-on role centered on SQL Server databases, data work, and SSRS and SSIS reporting, with supporting .NET development across the rest of the stack. The ideal candidate will be comfortable working in existing enterprise applications, troubleshooting production issues, implementing enhancements, and modernizing legacy solutions. Accessibility is the core purpose of this role. Every deliverable must meet WCAG 2.1 AA and Section 508, and accessibility is weighted as heavily as the technical focus.\nThis position is fully remote.\nRole Weighting\nSQL Server, data work, and reporting (SSRS and SSIS): approximately 50 percent\n.NET back-end development: approximately 20 percent\nMiddleware and APIs: approximately 15 percent\nFront-end development: approximately 15 percent\nAccessibility: a heavy, core requirement across all of the work above\nKey Responsibilities\nDesign, optimize, and maintain SQL Server databases, stored procedures, and queries, including performance tuning on large enterprise data sets.\nCreate, modify, and troubleshoot SSRS reports and SSIS packages supporting business operations.\nDevelop, enhance, and support enterprise applications using .NET technologies.\nDesign, build, and maintain backend services, APIs, and middleware integrations.\nImplement accessible code that meets WCAG 2.1 AA, and test with assistive technologies and automated tools.\nAnalyze and resolve complex production issues across multiple applications and environments, including data and reporting issues.\nBuild and enhance front-end interfaces using HTML5, CSS, Sass, and JavaScript.\nModernize legacy applications and reduce technical debt, applying current best practices.\nManage source control, deployments, and CI/CD processes using Azure DevOps.\nHandle classified and sensitive data in accordance with state security and privacy requirements.\nCollaborate with business stakeholders, analysts, QA teams, and technical staff to deliver reliable and secure solutions.\nRequired Qualifications\nBachelor's degree in Human-Computer Interaction (HCI), design, computer science, or a related field, or equivalent professional experience. A graduate degree in HCI is preferred. Multiple degrees and certifications are valued.\nAdvanced SQL Server experience, including database design, complex stored procedures, query optimization, and performance tuning. This is the core skill of the role.\nStrong experience creating and supporting SSRS reports and SSIS packages.\nDemonstrated experience coding to WCAG 2.1 AA, including accessibility testing with screen readers such as JAWS and automated tools such as axe. Formal accessibility training is expected. Accessibility certification is preferred, including DHS Trusted Tester, IAAP WAS, or CPACC.\n.NET development experience. C# experience is preferred.\nExperience developing and consuming REST services.\nFront-end experience with HTML5, CSS, Sass, and JavaScript, and UX and UI knowledge.\nExperience with Azure DevOps, including CI/CD pipelines.\nExperience supporting enterprise production applications.\nExperience handling classified or sensitive data in a regulated environment.\nPreferred Qualifications\nExperience supporting government or healthcare systems.\nExperience maintaining and modernizing legacy applications, with recent experience (within the last three years) in current frameworks and modern best practices.\nExperience working within an enterprise design system (Bootstrap and Material today, transitioning to an enterprise design system).\nExperience with Angular, GitHub, and AWS services.\nVendor Submission Guidance\nCode samples or a portfolio are required with submission. Candidates must be prepared to discuss and demonstrate hands-on SQL, reporting, and accessibility work with practical examples.\nThe strongest…",
+      "score": 67,
+      "zone": "low",
+      "matched": [
+        "dotnet",
+        "sql-server",
+        "azure",
+        "azure-devops",
+        "ci-cd",
+        "csharp",
+        "css",
+        "html",
+        "javascript",
+        "angular"
+      ],
+      "missing": [
+        "aws"
+      ],
+      "reasons": [
+        "Coincidencia fuerte de stack: .NET, SQL Server, Azure, Azure DevOps",
+        "Remoto pero restringido: IA, USA",
+        "Falta: AWS"
       ],
       "market": "abroad"
     },
@@ -6620,7 +6905,7 @@
       "posted_at": "2026-12-01",
       "expires_at": null,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-08",
       "description": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley.\nOur diverse 4,000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide.\nWhen you apply for this position, you're taking the first step in a process that goes beyond the ordinary. We aim to align your passions and skills with our vacancies, setting you on a path to exceptional career development and success.\nFull Stack .NET Developer at BairesDev\nAs a Full Stack .NET Developer, you will design and develop comprehensive software solutions using the Microsoft stack. You will integrate robust C#/.NET backends with modern React or Angular frontends to deliver seamless, high-performance web applications.\nWhat You'll Do\nArchitect and maintain scalable full-stack applications using C#/.NET Core and ASP.NET.\nBuild responsive and interactive user interfaces leveraging React or Angular frameworks.\nDesign and optimize relational databases and complex queries using SQL Server and Entity Framework.\nDevelop and integrate secure RESTful APIs to facilitate efficient data exchange between systems.\nCollaborate with cross-functional teams to translate business requirements into technical specifications and reusable components.\nEnsure software quality and reliability through consistent unit testing, debugging, and code reviews.\nWhat We Are Looking For\n4+ years of experience in Software Engineering with a focus on .NET technologies.\nProven expertise in developing full-stack applications using C#/.NET Core and ASP.NET.\nProficiency in frontend development with modern frameworks like React or Angular.\nStrong experience with SQL Server and ORM tools like Entity Framework.\nSolid understanding of RESTful API design and cloud platforms like Azure or AWS.\nAdvanced proficiency in English.\nHow we do make your work (and your life) easier:\n100% remote work (from anywhere).\nExcellent compensation in USD or your local currency if preferred\nHardware and software setup for you to work from home.\nFlexible hours: create your own schedule.\nPaid parental leaves, vacations, and national holidays.\nInnovative and multicultural work environment: collaborate and learn from the global Top 1% of talent.\nSupportive environment with mentorship, promotions, skill development, and diverse growth opportunities.\nJoin a global team where your unique talents can truly thrive and make a significant impact!\nApply now!",
       "score": 64,
       "zone": "low",
@@ -6911,7 +7196,7 @@
       "posted_at": "2026-11-24",
       "expires_at": null,
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-08",
       "description": "A FCamara está em busca de uma\nPessoa Desenvolvedora .NET - Pleno\n, para atuar em parceria com o maior Banco de Investimentos da América Latina, especializado em capital de investimento, de risco, além de gerenciamento de patrimônio e ativos globais.\nResponsabilidades e atribuições\nModelar arquiteturas de software em nuvem;\nTer conhecimento das tecnologias utilizadas pela equipe;\nTer capacidade de medir esforços e definir prazos de implementação;\nSaber lidar com pressão de prazos;\nSolucionar problemas que surgem durante os projetos;\nHabilidade de gerenciar conflitos e expectativas.\nRequisitos e qualificações\nHard Skills:\nExperiencia com nuvem (AWS, GCP, Azure, etc) (Mínimo de 1 ano);\nExperiência com .NET (C#) (Mais de 3 anos);\nExperience com banco de dados relacional (SQLServer, MySql, Postgres) (Mais de 3 anos);\nDesign Patterns;\nExperiência com testes unitários (TDD);\nConhecimento em GIT;\nConhecimento de metodologias ágeis (Scrum);\nConhecimento em Docker, Kubernets;\nConhecimento em frameworks de messageria (Kafka, ActiveMQ, RabbitMQ, etc..);\nBoa comunicação e trabalho em equipe;\nCapacidade de escrever código robusto, testável e validado;\nConhecimento em aplicações que precisem responder em alta disponibilidade e alta performance.\nDesejáveis:\nConhecimento de Mercado Financeiro;\nExperiência com ferramentas de Code Quality (sonar);\nExperiência com ferramentas de APM (Dynatrace, AppDynamics, DataDog, etc...);\nConhecimento em Prometheus, metricas e monitoramento;\nExperiência com aplicações SPA;\nConhecimento em ElasticSearch, Apache Lucene e GraphQL;\nExperiência trabalhando com implantação e gerenciamento de nuvem;\nExperiência com gerenciamento e implantação de CI/CD.\nSoft Skills:\nRaciocínio lógico e capacidade analítica;\nBoa Comunicação;\nEspírito de equipe e capacidade de resolução de conflitos;\nTer capacidade de comunicação com diversos perfis de stakeholders;\nHabilidade de trabalhar em equipes ágeis e multidisciplinares;\nCriatividade e Proatividade para imaginar diferentes cenários de uso das aplicações;\nOrganização.",
       "score": 64,
       "zone": "low",
@@ -7216,6 +7501,36 @@
       "market": "abroad"
     },
     {
+      "id": "job-1e40f97a",
+      "title": "Desenvolvedor .Fullstack .NET com IA",
+      "company": "Entelgy Brasil",
+      "location": "São Paulo, São Paulo, Brazil",
+      "remote": false,
+      "work_mode": "unknown",
+      "relocation": false,
+      "country": "BR",
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4499260226",
+      "source": "linkedin",
+      "attribution": null,
+      "posted_at": "2026-12-07",
+      "expires_at": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "description": "",
+      "score": 63,
+      "zone": "low",
+      "matched": [
+        "dotnet"
+      ],
+      "missing": [],
+      "reasons": [
+        "Coincidencia fuerte de stack: .NET",
+        "La oferta trae pocos detalles técnicos"
+      ],
+      "market": "abroad"
+    },
+    {
       "id": "job-d16af23f",
       "title": "Desenvolvedor .Net Sênior",
       "company": "Vertem",
@@ -7246,16 +7561,16 @@
       "market": "abroad"
     },
     {
-      "id": "job-ebb780da",
-      "title": "Dotnet Developer",
-      "company": "Solvo Global Careers",
-      "location": "Bogota, D.C., Capital District, Colombia",
+      "id": "job-fdb08555",
+      "title": "Desenvolvedor Full Stack .NET Pleno - Iniciativas em IA",
+      "company": "PrimeUp",
+      "location": "Greater Rio de Janeiro",
       "remote": false,
       "work_mode": "unknown",
       "relocation": false,
-      "country": "CO",
+      "country": null,
       "salary": null,
-      "url": "https://www.linkedin.com/jobs/view/4494893599",
+      "url": "https://www.linkedin.com/jobs/view/4497450833",
       "source": "linkedin",
       "attribution": null,
       "posted_at": "2026-12-07",
@@ -7286,6 +7601,36 @@
       "country": "CO",
       "salary": null,
       "url": "https://www.linkedin.com/jobs/view/4498416434",
+      "source": "linkedin",
+      "attribution": null,
+      "posted_at": "2026-12-07",
+      "expires_at": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "description": "",
+      "score": 63,
+      "zone": "low",
+      "matched": [
+        "dotnet"
+      ],
+      "missing": [],
+      "reasons": [
+        "Coincidencia fuerte de stack: .NET",
+        "La oferta trae pocos detalles técnicos"
+      ],
+      "market": "abroad"
+    },
+    {
+      "id": "job-0f00235a",
+      "title": "Senior .NET Engineer (Full Stack)",
+      "company": "Titan Clarity",
+      "location": "Brazil",
+      "remote": false,
+      "work_mode": "unknown",
+      "relocation": false,
+      "country": "BR",
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4496813055",
       "source": "linkedin",
       "attribution": null,
       "posted_at": "2026-12-07",
@@ -10316,6 +10661,114 @@
       "market": "abroad"
     },
     {
+      "id": "job-d97e76b4",
+      "title": "Full-Stack .NET Developer",
+      "company": "Rapinno Tech",
+      "location": "Remote (United States)",
+      "remote": true,
+      "work_mode": "remote",
+      "relocation": false,
+      "country": "US",
+      "salary": null,
+      "url": "https://himalayas.app/companies/rapinno-tech/jobs/full-stack-net-developer-9149362508?utm_source=api",
+      "source": "himalayas",
+      "attribution": {
+        "name": "Himalayas",
+        "url": "https://himalayas.app/companies/rapinno-tech/jobs/full-stack-net-developer-9149362508"
+      },
+      "posted_at": "2026-12-08",
+      "expires_at": "2027-02-06",
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-08",
+      "description": "Role: Full-Stack .NET Developer\nLocation: 100% Remote\nDuration: Long Term Contract\nDomain: Largest Enterprise Telecom Client\nRequired skills: C#, .Net, Front End (HTML/ CSSS/ JS), SOAP/ REST, SQL Server, GITetc\nThe Full-Stack Software Engineer will work closely with the Global Corporate Security\nTechnology [GCST] team to establish, coordinate, and manage the life cycle of software development services.\nThe selected candidate will possess strong knowledge and working experience with modern front-end technologies and web-standards. They will be comfortable with Full-Stack development with the C# .NET Framework (including Core, WebForms, and Entity), SQL Server and writing custom SQL, SOAP/Restful Technologies, and Version Control with GIT.\nThe developer will design, test, and continually re-engineer critical systems that are\nconsidered customer and business critical. The Engineer will work as a member of a small\nteam, and employ industry best practice methodologies to bring about the internal-efficiency\nand innovations that support the company and the customer.\nThe responsibilities of the engineer will deliver services associated with the full lifecycle of\napplication development. The lifecycle included but not limited to:\n1. Defining customer and the business needs\n2. Understanding server, network, security and associated hosting environment\n3. Data Modeling and Business Logic\n4. Application programming interface\n5. Developing and monitoring both user interface end-user experience\n6. Testing the changes and be involved in the deployment process\nOriginally posted on Himalayas",
+      "score": 58,
+      "zone": "low",
+      "matched": [
+        "dotnet",
+        "csharp",
+        "git",
+        "html",
+        "rest-api",
+        "sql-server"
+      ],
+      "missing": [],
+      "reasons": [
+        "Coincidencia fuerte de stack: .NET, SQL Server, C#, git",
+        "Remoto pero restringido: Remote (United States)"
+      ],
+      "market": "abroad"
+    },
+    {
+      "id": "job-3acd51ef",
+      "title": "Backend Engineer (.NET) - Remote Work",
+      "company": "BairesDev",
+      "location": "Ecuador",
+      "remote": true,
+      "work_mode": "remote",
+      "relocation": false,
+      "country": "EC",
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4498467366",
+      "source": "linkedin",
+      "attribution": null,
+      "posted_at": "2026-12-07",
+      "expires_at": null,
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-08",
+      "description": "At BairesDev®, we've been building technology projects for over 17 years, for clients that range from Google to the most innovative startups in Silicon Valley.\nOur team of 4,000+ people, the Top 1% of tech talent, works 100% remotely from all over the world.\nApply once and you'll be considered for this role and for every new one that fits your profile.\nBackend Engineer (.NET) at BairesDev\nAs a Backend Engineer (.NET), you will design and develop high-performance APIs and services using the latest Microsoft technology stack. You will take ownership of the server-side logic, ensuring seamless integration between database systems and front-facing applications while maintaining high standards for scalability and reliability.\nWhat You'll Do:\nDesign and implement scalable RESTful APIs and backend services using C# and ASP.NET Core.\nDevelop and maintain complex database schemas and optimize queries within MSSQL/SQL Server environments.\nLeverage Entity Framework to manage data access layers and ensure efficient object-relational mapping.\nArchitect and deploy secure cloud-native solutions on Azure to support enterprise-grade applications.\nCollaborate with cross-functional teams to define technical requirements and drive the evolution of the software architecture.\nWhat we are looking for:\n4+ years of experience in Backend Engineering with a focus on the Microsoft stack.\nProficiency in C#, .NET Core, and ASP.NET Core for building scalable APIs.\nStrong expertise in MSSQL or SQL Server, including database design and optimization.\nExperience with Entity Framework and RESTful service architecture.\nHands-on experience with Azure deployment and cloud infrastructure.\nAdvanced proficiency in English.\nWhat helps you stand out:\nREST APIs with .NET Core in production.\nAzure in your day-to-day work.\nAutomated testing with xUnit or NUnit.\nHow we make your work (and your life) easier:\n100% remote work (from anywhere).\nExcellent compensation in USD or your local currency if preferred\nHardware and software setup for you to work from home.\nFlexible hours: create your own schedule.\nPaid parental leaves, vacations, and holidays.\nInnovative and multicultural work environment: collaborate and learn from the global Top 1% of talent.\nSupportive environment with mentorship, promotions, skill development, and diverse growth opportunities.\nHow it works:\n1. Complete your application and activate your profile. It only takes 5 minutes.\n2. We move forward with the strongest profiles for each role. If yours is one of them, we'll get in touch to schedule the next steps.\n3. And here's the good news: you only need to apply once. Dozens of new roles come in every day, and your profile is automatically in the running for every one that fits you.\nApply now!",
+      "score": 58,
+      "zone": "low",
+      "matched": [
+        "dotnet",
+        "aspnet-core",
+        "azure",
+        "csharp",
+        "entity-framework",
+        "rest-api",
+        "sql-server",
+        "xunit"
+      ],
+      "missing": [
+        "nunit"
+      ],
+      "reasons": [
+        "Coincidencia fuerte de stack: .NET, Azure, SQL Server, xUnit",
+        "Remoto pero restringido: Ecuador",
+        "Falta: NUnit"
+      ],
+      "market": "abroad"
+    },
+    {
+      "id": "job-9329371e",
+      "title": "Desarrollador/a Azure con Experiencia",
+      "company": "EY",
+      "location": "Santiago Metropolitan Area",
+      "remote": false,
+      "work_mode": "unknown",
+      "relocation": false,
+      "country": null,
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4496492168",
+      "source": "linkedin",
+      "attribution": null,
+      "posted_at": "2026-12-07",
+      "expires_at": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "description": "En EY, tendrás la oportunidad de desarrollar una carrera tan única como tú, con una visión global, el apoyo, la cultura inclusiva y la tecnología para convertirte en la mejor versión de ti. Contamos con tu voz y perspectiva únicas para ayudar a que EY también sea aún mejor. Súmate a nosotros y construye una experiencia excepcional para ti y un mejor mundo de negocio para todos.\n¿Y si tu curiosidad pudiera ayudar a construir el mundo que todos imaginamos?\n¿Y si tu curiosidad pudiera ayudar a construir el mundo que todos imaginamos?\nAquí en EY, tendrás la oportunidad de crear una experiencia verdaderamente excepcional. Te capacitaremos con la última tecnología, trabajarás con equipos de alto desempeño y te brindaremos a escala global una cultura diversa e inclusiva que necesitas para descubrir todo tu potencial. A través de nuestros programas de entrenamiento, desarrollarás las habilidades que necesitas para mantenerte a la vanguardia hoy y en el futuro, todo mientras construyes una red de colegas, mentores y líderes que estarán en el viaje contigo en EY y más allá.\nLa oportunidad: tu próxima aventura te espera\nEl área de Tax ofrece servicios en todas las disciplinas fiscales para ayudar a nuestros clientes a prosperar en esta era de cambios rápidos. Combinamos nuestro excepcional conocimiento y experiencia con las personas y las plataformas tecnológicas que nos convierten en un socio ideal para sus necesidades relacionadas con los impuestos.\nComo parte del equipo de Consultoría Tecnológica Tributaria, tendrás la oportunidad de asesorar a nuestros clientes con el fin de garantizar el buen funcionamiento de su negocio, acorde a la normativa vigente.\nTus responsabilidades clave:\nDesarrollo de aplicaciones empresariales, analisis de requerimientos, prueba de funcionalidades, reuniones con usuarios expertos, pruebas de integración.\nLo que buscamos:\nTener una mentalidad ágil y orientada al crecimiento. Lo que sabes importa. Pero la mentalidad correcta es igualmente importante para determinar el éxito. Buscamos personas innovadoras, que puedan trabajar de manera ágil y seguir el ritmo de un mundo que cambia rápidamente.\nSer curioso/a y tener un propósito. Buscamos personas que vean oportunidades en lugar de desafíos, que hagan mejores preguntas para buscar mejores respuestas que creen un mejor mundo laboral.\nSer inclusivo/a. Buscamos personas que busquen y adopten perspectivas diversas, que valoren las diferencias y trabajen en equipo de manera inclusiva para generar seguridad y confianza.\nRequisitos:\nProgramador, analista informatico o carreras afines.\nCertificaciones Azure.\nExperiencia de al menos 2 años en desarrollo de aplicaciones utilizando tecnologias azure para empresas.\nAlto nivel de proactividad e innovación.\nConocimientos de CosmoDB, Synapse, Orientacion a Objetos, BD no relacionales, DevOps\nQué hay para ti\nAcelera tus capacidades técnicas y habilidades de liderazgo transformador con cursos y programas de desarrollo enfocados en tu futuro.\nAmplía tus horizontes trabajando en equipos altamente integrados en todo el mundo y colabora con personas de diversos orígenes, tanto a nivel profesional como cultural.\nSaca lo mejor de ti con una inversión continua en tu bienestar personal y desarrollo profesional.\nDesarrolla tu propio propósito personal y ayúdanos a crear un efecto dominó positivo en nuestros equipos, nuestro negocio, clientes y sociedad, construyendo juntos un mejor mundo de laboral.\nSi te incorporas a EY, ofrecemos un paquete de compensación competitivo en el sector y recibirás recompensas en función de tu desempeño. Nuestro paquete Total Rewards incluye una variedad de programas y beneficios diseñados para contribuir con tu bienestar. Además, ofrecemos:\nDesarrollo profesional basado en un extenso programa de capacitación, coordinado por EY University (EYU), nuestra universidad corporativa.\nPrograma EY Badges: un programa único y de vanguardia para el desarrollo profesional, el aprendizaje y el reconocimiento, que…",
+      "score": 58,
+      "zone": "low",
+      "matched": [
+        "azure"
+      ],
+      "missing": [],
+      "reasons": [
+        "Coincidencia fuerte de stack: Azure",
+        "La oferta trae pocos detalles técnicos"
+      ],
+      "market": "abroad"
+    },
+    {
       "id": "job-9a206cec",
       "title": "Junior .NET Developer",
       "company": "IgniteTalent",
@@ -10519,46 +10972,6 @@
         "Falta: AWS, Java, Spring Boot"
       ],
       "market": "peru"
-    },
-    {
-      "id": "job-3acd51ef",
-      "title": "Backend Engineer (.NET) - Remote Work | REF#311854",
-      "company": "BairesDev",
-      "location": "Paraguay",
-      "remote": true,
-      "work_mode": "remote",
-      "relocation": false,
-      "country": null,
-      "salary": null,
-      "url": "https://www.linkedin.com/jobs/view/4497028670",
-      "source": "linkedin",
-      "attribution": null,
-      "posted_at": "2026-12-01",
-      "expires_at": null,
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-04",
-      "description": "At BairesDev®, we've been building technology projects for over 17 years, for clients that range from Google to the most innovative startups in Silicon Valley.\nOur team of 4,000+ people, the Top 1% of tech talent, works 100% remotely from all over the world.\nApply once and you'll be considered for this role and for every new one that fits your profile.\nBackend Engineer (.NET) at BairesDev\nAs a Backend Engineer (.NET), you will design and develop high-performance APIs and services using the latest Microsoft technology stack. You will take ownership of the server-side logic, ensuring seamless integration between database systems and front-facing applications while maintaining high standards for scalability and reliability.\nWhat You'll Do\nDesign and implement scalable RESTful APIs and backend services using C# and ASP.NET Core.\nDevelop and maintain complex database schemas and optimize queries within MSSQL/SQL Server environments.\nLeverage Entity Framework to manage data access layers and ensure efficient object-relational mapping.\nArchitect and deploy secure cloud-native solutions on Azure to support enterprise-grade applications.\nCollaborate with cross-functional teams to define technical requirements and drive the evolution of the software architecture.\nWhat We Are Looking For\n4+ years of experience in Backend Engineering with a focus on the Microsoft stack.\nProficiency in C#, .NET Core, and ASP.NET Core for building scalable APIs.\nStrong expertise in MSSQL or SQL Server, including database design and optimization.\nExperience with Entity Framework and RESTful service architecture.\nHands-on experience with Azure deployment and cloud infrastructure.\nAdvanced proficiency in English.\nWhat Helps You Stand Out\nREST APIs with .NET Core in production.\nAzure in your day-to-day work.\nAutomated testing with xUnit or NUnit.\nHow We Make Your Work (and Your Life) Easier\n100% remote work (from anywhere).\nExcellent compensation in USD or your local currency if preferred\nHardware and software setup for you to work from home.\nFlexible hours: create your own schedule.\nPaid parental leaves, vacations, and national holidays.\nInnovative and multicultural work environment: collaborate and learn from the global Top 1% of talent.\nSupportive environment with mentorship, promotions, skill development, and diverse growth opportunities.\nHow It Works\nComplete your application and activate your profile. It only takes 5 minutes.\nWe move forward with the strongest profiles for each role. If yours is one of them, we'll get in touch to schedule the next steps.\nAnd here's the good news: you only need to apply once. Dozens of new roles come in every day, and your profile is automatically in the running for every one that fits you.\nApply now!\nBD-PRIO-2026",
-      "score": 58,
-      "zone": "low",
-      "matched": [
-        "dotnet",
-        "aspnet-core",
-        "azure",
-        "csharp",
-        "entity-framework",
-        "rest-api",
-        "sql-server",
-        "xunit"
-      ],
-      "missing": [
-        "nunit"
-      ],
-      "reasons": [
-        "Coincidencia fuerte de stack: .NET, Azure, SQL Server, xUnit",
-        "Remoto pero restringido: Paraguay",
-        "Falta: NUnit"
-      ],
-      "market": "abroad"
     },
     {
       "id": "job-325361b6",
@@ -11198,44 +11611,6 @@
         "Coincidencia fuerte de stack: .NET, Azure, Azure DevOps, CI/CD",
         "Remoto pero restringido: Remote (United States)",
         "Pide 8+ años de experiencia"
-      ],
-      "market": "abroad"
-    },
-    {
-      "id": "job-d97e76b4",
-      "title": "Full-Stack .NET Developer",
-      "company": "Rapinno Tech",
-      "location": "Remote (United States)",
-      "remote": true,
-      "work_mode": "remote",
-      "relocation": false,
-      "country": "US",
-      "salary": null,
-      "url": "https://himalayas.app/companies/rapinno-tech/jobs/full-stack-net-developer-9149362508?utm_source=api",
-      "source": "himalayas",
-      "attribution": {
-        "name": "Himalayas",
-        "url": "https://himalayas.app/companies/rapinno-tech/jobs/full-stack-net-developer-9149362508"
-      },
-      "posted_at": "2026-10-09",
-      "expires_at": "2026-12-08",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-08",
-      "description": "Role: Full-Stack .NET Developer\nLocation: 100% Remote\nDuration: Long Term Contract\nDomain: Largest Enterprise Telecom Client\nRequired skills: C#, .Net, Front End (HTML/ CSSS/ JS), SOAP/ REST, SQL Server, GITetc\nThe Full-Stack Software Engineer will work closely with the Global Corporate Security\nTechnology [GCST] team to establish, coordinate, and manage the life cycle of software development services.\nThe selected candidate will possess strong knowledge and working experience with modern front-end technologies and web-standards. They will be comfortable with Full-Stack development with the C# .NET Framework (including Core, WebForms, and Entity), SQL Server and writing custom SQL, SOAP/Restful Technologies, and Version Control with GIT.\nThe developer will design, test, and continually re-engineer critical systems that are\nconsidered customer and business critical. The Engineer will work as a member of a small\nteam, and employ industry best practice methodologies to bring about the internal-efficiency\nand innovations that support the company and the customer.\nThe responsibilities of the engineer will deliver services associated with the full lifecycle of\napplication development. The lifecycle included but not limited to:\n1. Defining customer and the business needs\n2. Understanding server, network, security and associated hosting environment\n3. Data Modeling and Business Logic\n4. Application programming interface\n5. Developing and monitoring both user interface end-user experience\n6. Testing the changes and be involved in the deployment process\nOriginally posted on Himalayas",
-      "score": 58,
-      "zone": "low",
-      "matched": [
-        "dotnet",
-        "csharp",
-        "git",
-        "html",
-        "rest-api",
-        "sql-server"
-      ],
-      "missing": [],
-      "reasons": [
-        "Coincidencia fuerte de stack: .NET, SQL Server, C#, git",
-        "Remoto pero restringido: Remote (United States)"
       ],
       "market": "abroad"
     },
@@ -13205,6 +13580,40 @@
       "market": "abroad"
     },
     {
+      "id": "job-98630af4",
+      "title": "Software Developer in Test (Azure SQL)",
+      "company": "USA Infotech",
+      "location": "USA",
+      "remote": true,
+      "work_mode": "remote",
+      "relocation": false,
+      "country": "US",
+      "salary": null,
+      "url": "https://www.indeed.com/viewjob?jk=01a12dc3f548b154",
+      "source": "indeed",
+      "attribution": null,
+      "posted_at": "2026-12-08",
+      "expires_at": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "description": "We believe that great work starts with great people-and we ARE doing great work, so we need more great people! Come join a mission-driven team, building systems that support Americans by improving our nation's healthcare systems and helping millions of Americans get the healthcare they need to live lives fully flourishing. We foster a positive, inclusive work culture where we live the values of collaboration, integrity, & innovation. Our management team has decades of experience serving the American public and demonstrate a commitment to employee growth in fulfilling and purposeful work for long-term success. You’ll work alongside like‑minded professionals who are passionate about what they do and committed to delivering meaningful results. If you’re looking for a place where your skills are valued, your voice is heard, and your career can grow by contributing to civic good, we'd love to hear from you.\nU.S. Citizens required for Federal data access\nThe Software Developer in Test (SDET) uses expertise to design, develop, code, test, and debug automated software testing systems and harnesses, with a focus on transactional databases, backend systems, and database programmability (stored procedures, functions, triggers). Work may also extend into related areas such as data warehousing and analytics.\nKey Responsibilities:\nIntegrate and execute automated test suites within Azure DevOps (or TFS) CI/CD pipelines.\nDesign, develop, code, test, and debug automated software testing systems and harnesses.\nUse experience as a developer in a structured programming language (Python, C#, etc.) for development of automated test processes and automated test data\nDevelop and maintain automated test suites targeting SQL programmability (stored procedures, functions, triggers) and backend/transactional database systems.\nPerform engineering evaluation, ad-hoc and structured software testing, and statistical analysis/modeling as needed.\nWork with users and stakeholders to define system scope, objectives, and test requirements.\nProvide analytical support and technical advice during conceptualization, development, and implementation phases.\nPlan and schedule testing/automation project tasks with users, systems software, and operations personnel, including objectives, time frames, costs, and manpower requirements.\nIdentify and document software/system hazards using established analysis tools and techniques.\nReview and evaluate systems and software for adherence to government and commercial directives, standards, guidelines, and criteria concerning software and systems safety.\nConfirm design mitigations are captured in design documentation and verify their implementation.\nMaintain configuration management procedures for test assets and automation harnesses.\nMay serve as project lead, instructing, assigning, directing, and monitoring the performance of assigned systems developers/analysts\nRequired minimum qualifications:\nBachelor's degree OR associate’s degree and 2 years of relevant experience OR High School Diploma /GED and 4 years of relevant experience.\n7 additional years of relevant experience\nMust be a US Citizen\nCandidates that do not meet the required qualifications will not be considered.\nPreferred qualifications:\nExperience with development in a structured programming language such as Python or C#\nExperience with performing comprehensive data model analysis\nExperience with optimizing existing processes.\nExperience with migrating large data sets into new platforms",
+      "score": 53,
+      "zone": "low",
+      "matched": [
+        "azure",
+        "azure-devops",
+        "ci-cd",
+        "csharp",
+        "python"
+      ],
+      "missing": [],
+      "reasons": [
+        "Coincidencia fuerte de stack: Azure, Azure DevOps, CI/CD, Python",
+        "Remoto pero restringido: USA"
+      ],
+      "market": "abroad"
+    },
+    {
       "id": "job-1f353eb8",
       "title": "Desenvolvedor Full Stack .NET (Angular)",
       "company": "MJV INNOVATION",
@@ -13450,6 +13859,40 @@
         "Coincidencia fuerte de stack: .NET, C#, Azure, Azure DevOps",
         "Remoto pero restringido: Remote (Canada)",
         "Falta: Elasticsearch, Service Bus"
+      ],
+      "market": "abroad"
+    },
+    {
+      "id": "job-6997d126",
+      "title": "Tier III Service Desk Engineer",
+      "company": "Unio Digital",
+      "location": "Remote (Worldwide)",
+      "remote": true,
+      "work_mode": "remote",
+      "relocation": false,
+      "country": null,
+      "salary": null,
+      "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
+      "source": "remotive",
+      "attribution": {
+        "name": "Remotive",
+        "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045"
+      },
+      "posted_at": "2026-12-07",
+      "expires_at": null,
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-08",
+      "description": "Unió Digital is an Arizona-based managed service provider (MSP) delivering Managed IT Services, Low Voltage Cabling, Access Control, Video Surveillance, and Intrusion Services. We believe technology should be intuitive, not intimidating.\nWe are looking for an experienced Tier 3 Service Desk Technician with exceptional problem-solving skills. You will serve as the escalation point within the team, resolving complex technical issues while also leading client onboarding and project initiatives. You are expected to be involved in direct end-user support when required. If you have a passion for ensuring top-quality user support and thrive in a collaborative environment, this role is for you.\nDuties\n· Lead and support our helpdesk environment for managed service clients\n· Coordinate and manage client projects, acting as a bridge between the technical team and the client to ensure project success\n· Provide above and beyond support to our clients and respond to queries for technical assistance in person, via phone, or electronically as required\n· Provide training and support to clients during the onboarding process to ensure they understand how to effectively use their new IT systems and services.\n· Develop project plans for client onboarding and standardization projects, outlining tasks, resources required, and estimated timelines\n· Install, configure, diagnose, test and resolve technical hardware and software issues\n· Maintain and update written client and process documentation to ensure effective knowledge management\n· Provide mentorship and guidance to Tier I and Tier II service desk technicians, fostering a collaborative and knowledgeable team environment\n· Contribute to the development and improvement of IT service management processes and practices\n· Evaluate and anticipate IT trends and recommend strategies and implement improvement initiatives\nOur Technology Stack\n· Helpdesk / Ticketing – HaloPSA\n· Documentation – Hudu\n· RMM – Intune / Immybot\n· Networking – Meraki\n· Email/Calendar/Voice/AD – Microsoft 365\n· Security Cameras – Rhombus / Avigilon\n· Door Access – Avigilon\nQualification\n· 6+ years of experience providing IT services and end-user support\n· Prior experience at a managed service provider is critical to understand the fast-paced nature of the industry\n· Client-oriented approach with a passion for delivering high-quality customer service\n· Proven experience leading IT projects\n· A self-starter who is eager to expand their qualifications\n· Background in providing direct end-user support\n· High level of attention to detail\n· Excellent verbal and written communication skills\n· IT-related degree and/or certifications (Cisco, A+, Network+, Microsoft, or equivalent)\n· Advanced technical knowledge, including experience with Azure AD, Active Directory, Intune, or other RMM agents\nOur Core Values\nDream Big, Then Make it Real\nWe flex our imagination and challenge ourselves to a higher standard. Do, rather than talk and tell.\nClient Driven Results\nClients trust us to find solutions that deliver exceptional results. When they succeed, we succeed.\nOwn Your Progress\nWe continuously improve through rapid innovation and embracing our mistakes. Own it means a relentless pursuit of the solution.\nWe Do It Right…even when no one’s watching. Period.",
+      "score": 52,
+      "zone": "low",
+      "matched": [
+        "azure"
+      ],
+      "missing": [],
+      "reasons": [
+        "Coincidencia fuerte de stack: Azure",
+        "Puesto remoto abierto al extranjero",
+        "La oferta trae pocos detalles técnicos"
       ],
       "market": "abroad"
     },
@@ -14016,40 +14459,6 @@
       "market": "abroad"
     },
     {
-      "id": "job-6997d126",
-      "title": "Tier III Service Desk Engineer",
-      "company": "Unio Digital",
-      "location": "Remote (Worldwide)",
-      "remote": true,
-      "work_mode": "remote",
-      "relocation": false,
-      "country": null,
-      "salary": null,
-      "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
-      "source": "remotive",
-      "attribution": {
-        "name": "Remotive",
-        "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045"
-      },
-      "posted_at": "2026-11-07",
-      "expires_at": null,
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-06",
-      "description": "Unió Digital is an Arizona-based managed service provider (MSP) delivering Managed IT Services, Low Voltage Cabling, Access Control, Video Surveillance, and Intrusion Services. We believe technology should be intuitive, not intimidating.\nWe are looking for an experienced Tier 3 Service Desk Technician with exceptional problem-solving skills. You will serve as the escalation point within the team, resolving complex technical issues while also leading client onboarding and project initiatives. You are expected to be involved in direct end-user support when required. If you have a passion for ensuring top-quality user support and thrive in a collaborative environment, this role is for you.\nDuties\n· Lead and support our helpdesk environment for managed service clients\n· Coordinate and manage client projects, acting as a bridge between the technical team and the client to ensure project success\n· Provide above and beyond support to our clients and respond to queries for technical assistance in person, via phone, or electronically as required\n· Provide training and support to clients during the onboarding process to ensure they understand how to effectively use their new IT systems and services.\n· Develop project plans for client onboarding and standardization projects, outlining tasks, resources required, and estimated timelines\n· Install, configure, diagnose, test and resolve technical hardware and software issues\n· Maintain and update written client and process documentation to ensure effective knowledge management\n· Provide mentorship and guidance to Tier I and Tier II service desk technicians, fostering a collaborative and knowledgeable team environment\n· Contribute to the development and improvement of IT service management processes and practices\n· Evaluate and anticipate IT trends and recommend strategies and implement improvement initiatives\nOur Technology Stack\n· Helpdesk / Ticketing – HaloPSA\n· Documentation – Hudu\n· RMM – Intune / Immybot\n· Networking – Meraki\n· Email/Calendar/Voice/AD – Microsoft 365\n· Security Cameras – Rhombus / Avigilon\n· Door Access – Avigilon\nQualification\n· 6+ years of experience providing IT services and end-user support\n· Prior experience at a managed service provider is critical to understand the fast-paced nature of the industry\n· Client-oriented approach with a passion for delivering high-quality customer service\n· Proven experience leading IT projects\n· A self-starter who is eager to expand their qualifications\n· Background in providing direct end-user support\n· High level of attention to detail\n· Excellent verbal and written communication skills\n· IT-related degree and/or certifications (Cisco, A+, Network+, Microsoft, or equivalent)\n· Advanced technical knowledge, including experience with Azure AD, Active Directory, Intune, or other RMM agents\nOur Core Values\nDream Big, Then Make it Real\nWe flex our imagination and challenge ourselves to a higher standard. Do, rather than talk and tell.\nClient Driven Results\nClients trust us to find solutions that deliver exceptional results. When they succeed, we succeed.\nOwn Your Progress\nWe continuously improve through rapid innovation and embracing our mistakes. Own it means a relentless pursuit of the solution.\nWe Do It Right…even when no one’s watching. Period.",
-      "score": 52,
-      "zone": "low",
-      "matched": [
-        "azure"
-      ],
-      "missing": [],
-      "reasons": [
-        "Coincidencia fuerte de stack: Azure",
-        "Puesto remoto abierto al extranjero",
-        "La oferta trae pocos detalles técnicos"
-      ],
-      "market": "abroad"
-    },
-    {
       "id": "job-2e7a8c89",
       "title": ".NET & Azure Solutions Architect",
       "company": "Sequoia Connect",
@@ -14099,6 +14508,43 @@
         "Falta: Kubernetes, Service Bus, Terraform"
       ],
       "market": "abroad"
+    },
+    {
+      "id": "job-fa0ce15a",
+      "title": "Desarrollador FullStack .NET/Java /React / Exp Banca",
+      "company": "Valtx Perú",
+      "location": "San Isidro, Peru",
+      "remote": false,
+      "work_mode": "hybrid",
+      "relocation": false,
+      "country": "PE",
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4499875463",
+      "source": "linkedin",
+      "attribution": null,
+      "posted_at": "2026-12-08",
+      "expires_at": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "description": "En Valtx, empresa con 25 años de experiencia en el mercado peruano, cuyo objetivo principal es convertirse en un socio estratégico, mediante soluciones tecnológicas en los diversos aspectos de los procesos de negocios; el desarrollo, implementación y mantenimiento de aplicaciones e infraestructura tecnológica para el negocio; y consultoría en diversos procesos de transformación, nos encontramos en la búsqueda de un DESARROLLADOR\nFULLSTACK .NET\n¿Cuáles serán tus funciones?\nApoyar en el desarrollo y mantenimiento de aplicaciones WEB Java, implementando funcionalidades de acuerdo con los requerimientos del proyecto y lineamientos del equipo técnico.\nColaborar en la identificación y corrección de errores, realizando pruebas unitarias simples para asegurar la calidad y estabilidad del código.\nTrabajar de forma colaborativa con el equipo de desarrollo, documentando el código, participando en reuniones técnicas y siguiendo buenas prácticas de programación.\n¿Qué requisitos necesitamos?\n.Net 8 (APIS)\nSql Server\nReact,\nPostman\nConocimiento de sistemas operativos en especial Windows server y linux, Ctrl-M, Bitbucket y Git, encriptación de información (llaves simétricas y asimétricas), integración y despliegue continuo implementación en pipelines\nHabilidad para coordinar con equipos diversos (soporte, comunicaciones, usuarios\nManejó de trabajo bajo presión\nCompromiso para implementar proyectos en fecha\nDeseable conocimientos de herramientas como Jira, confluence y Service Now.\nExperiencia en Banca\nFormación\nTécnico, Bachiller o Titulo de la Carrera de Ingeniería de Sistemas, Informática o afines.\nExperiencia\n5+ años en desarrollo Fullstack Java .NET\nCondiciones De Trabajo\nTrabajo híbrido (2 veces por semana)\nL a V de 9:00am a 6pm\nBeneficios\nPlanilla Completa desde el 1er día de trabajo.\nEPS\nConvenios Corporativos.\nCrecimiento y desarrollo profesional.\n¿Por qué Valtx?\nPorque creemos que el talento se potencia con propósito. En Valtx no solo desarrollamos tecnología, transformamos negocios y acompañamos a nuestros colaboradores en su desarrollo profesional, promoviendo una cultura colaborativa, cercana y orientada a la excelencia.\n¿Estás listo para construir soluciones que marcan la diferencia?\nPostula hoy y forma parte de un equipo que evoluciona contigo.",
+      "score": 51,
+      "zone": "low",
+      "matched": [
+        "dotnet",
+        "react",
+        "git",
+        "sql-server"
+      ],
+      "missing": [
+        "java"
+      ],
+      "reasons": [
+        "Coincidencia parcial de stack: .NET, React, SQL Server, git",
+        "Puesto en Perú",
+        "Pide 25+ años de experiencia",
+        "Falta: Java"
+      ],
+      "market": "peru"
     },
     {
       "id": "job-4f5a0ba0",
@@ -14737,36 +15183,6 @@
         "Remoto pero restringido: Remote (United States)",
         "Pide 7+ años de experiencia",
         "Falta: Service Bus"
-      ],
-      "market": "abroad"
-    },
-    {
-      "id": "job-69b4b12e",
-      "title": "Full Stack Developer C#",
-      "company": "Ria Money Transfer",
-      "location": "Santiago, Santiago Metropolitan Region, Chile",
-      "remote": false,
-      "work_mode": "unknown",
-      "relocation": false,
-      "country": "CL",
-      "salary": null,
-      "url": "https://www.linkedin.com/jobs/view/4496177989",
-      "source": "linkedin",
-      "attribution": null,
-      "posted_at": "2026-12-06",
-      "expires_at": null,
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
-      "description": "",
-      "score": 50,
-      "zone": "low",
-      "matched": [
-        "csharp"
-      ],
-      "missing": [],
-      "reasons": [
-        "Coincidencia fuerte de stack: C#",
-        "La oferta trae pocos detalles técnicos"
       ],
       "market": "abroad"
     },
@@ -18091,6 +18507,42 @@
       "market": "abroad"
     },
     {
+      "id": "job-35e22066",
+      "title": "Manager, Software Development",
+      "company": "OneSource Virtual",
+      "location": "Remote, USA",
+      "remote": true,
+      "work_mode": "remote",
+      "relocation": false,
+      "country": "US",
+      "salary": null,
+      "url": "https://www.indeed.com/viewjob?jk=0d337da216e3f5c7",
+      "source": "indeed",
+      "attribution": null,
+      "posted_at": "2026-12-08",
+      "expires_at": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "description": "OneSource Virtual (OSV) has worked exclusively with Workday customers since 2008 to deliver compliant, in-tenant technology and expert services to automate the administrative, transactional tasks of payroll, taxes, earned wage access, accounts payable, and benefits. With over 1,600 customers and $250+ billion in treasury movement annually, OSV helps organizations maximize their Workday investment and operate it with confidence. Payroll, benefits, and finance solutions — all in one place.\nThe Manager of Software Development is responsible for managing all aspects of the development lifecycle of software products.\n° Provides technical leadership and guidance to the organization.\n° Plans, coordinates and manages all the actions of the development team.\n° Ensures appropriate procedures and processes are followed in development and deployment of products.\n° Sets attainable goals with team members and maximizes productivity.\n° Act as liaison between the department and senior leadership.\n° Provides guidance and mentorship to team members and helps clear hurdles to increase productivity and maximize performance.\n° Sets accurate time estimates for work from the team\n° Work closely with the higher Leadership, Technical Lead, Business Analysts, Scrum Master, and others to identify tasks and schedules to meet project deadlines.\nCompetencies\n° Detail-oriented and thorough in organizing technical information and tasks.\n° Able to communicate effectively with team members, customers, peers, and management – written and oral.\n° Ability to quickly assess and react to changing circumstances and latest information.\n° Creative and analytical thinker with strong problem-solving skills.\n° Effective delegation and mentoring skills\n° Ability to assess adherence to standards and proper exceptions\nSupervisory Responsibility\n° This role has supervisory responsibilities of a development team\nQualifications and Experience\n° Bachelor’s degree in Computer Science or computer related field.\n° 10+ years of development experience with involvement in various phases of software lifecycle.\n° 5+ years of experience as Sr./Lead developer developing applications using Microsoft tech Stack (C#.NET, Entity Framework, ADO.NET, MVC).\n° 5+ years of experience of developing and consuming SOAP/REST based Web Services.\n° 3+ years of experience developing applications using Database and SQL.\n° 3+ years of experience in Object Oriented Database and Git version control.\n° Experience with Agile Development methodology using Scrum.\n° Experience working in a CI/CD environment and designing pipeline.\nPreferred Skills\n° Previous experience in Front End Development.\n° Experience with Workday API’s and building integration using Workday Studio.\n° Development experience in Salesforce using APEX, SOQL, Visual Force, Process Builders, Workflows, and custom lighting components.\n° Salesforce Certification.\nLI-REMOTE\nYou are encouraged to learn and share ideas when you join the OneSource Virtual team. We reward innovative thinking, fresh perspectives, creative collaboration, and hard work. As an organization experiencing routine strategic growth, we are always on the lookout for intelligent, talented, and forward-thinking professionals to join our team. OSV employees enjoy a values-based culture, upward mobility, and professional development with opportunities of all kinds.",
+      "score": 44,
+      "zone": "low",
+      "matched": [
+        "ci-cd",
+        "csharp",
+        "dotnet",
+        "entity-framework",
+        "git",
+        "react"
+      ],
+      "missing": [],
+      "reasons": [
+        "Coincidencia fuerte de stack: .NET, CI/CD, React, C#",
+        "Remoto pero restringido: Remote, USA",
+        "Pide 10+ años de experiencia"
+      ],
+      "market": "abroad"
+    },
+    {
       "id": "job-1fdffc82",
       "title": "Analista Programador Senior en IA y Visión Computacional",
       "company": "CESEL Ingenieros",
@@ -19039,6 +19491,56 @@
         "Coincidencia fuerte de stack: .NET, VB.NET, C#",
         "Remoto pero restringido: Remote (United States)",
         "La oferta trae pocos detalles técnicos"
+      ],
+      "market": "abroad"
+    },
+    {
+      "id": "job-fa25bbe7",
+      "title": "Software Engineer",
+      "company": "Rediantt",
+      "location": "Remote, USA",
+      "remote": true,
+      "work_mode": "remote",
+      "relocation": false,
+      "country": "US",
+      "salary": {
+        "min": 80500.0,
+        "max": 235000.0,
+        "currency": "USD",
+        "period": "yearly"
+      },
+      "url": "https://www.indeed.com/viewjob?jk=83d1cfab45b62f51",
+      "source": "indeed",
+      "attribution": null,
+      "posted_at": "2026-12-08",
+      "expires_at": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "description": "Overview\nJoin our software engineering team to build dependable applications that solve practical user and business needs. You’ll contribute across the development lifecycle, from system design and web development to testing and release. Your impact: By designing scalable systems and reliable APIs, you’ll help users access consistent, responsive applications.\nResponsibilities\nDevelop and maintain software and web applications using suitable programming languages and frameworks.\nDesign RESTful APIs (application programming interfaces), microservices, and SQL-backed data solutions, including MySQL.\nApply software design principles and design patterns to support system development, scalability, and maintainability.\nCollaborate in Agile software development, use version control, and contribute to continuous integration and continuous delivery (CI/CD).\nBuild and support front-end development, cloud infrastructure, and IT infrastructure across Linux and platforms such as AWS or Azure.\nQualifications\nExperience in software development, application development, software engineering, or a related area.\nFamiliarity with JavaScript and JavaScript frameworks, Ruby on Rails, React, Express, REST, and APIs; experience with Git, GitHub, or SVN is useful.\nKnowledge of SQL, MySQL, Agile practices, scalable systems, and cloud-based development.\nProgramming experience with one or more of Python, Java, C#,.NET, C, C++, or VBA; familiarity with role-based access control (RBAC) is a plus.\nQuantum engineering experience is a nice-to-have, not a requirement.\nPay: $80,500.00 - $235,000.00 per year\nWork Location: Remote",
+      "score": 42,
+      "zone": "low",
+      "matched": [
+        "azure",
+        "ci-cd",
+        "csharp",
+        "dotnet",
+        "git",
+        "javascript",
+        "microservices",
+        "python",
+        "react",
+        "rest-api"
+      ],
+      "missing": [
+        "aws",
+        "java",
+        "mysql",
+        "ruby"
+      ],
+      "reasons": [
+        "Coincidencia parcial de stack: Azure, .NET, CI/CD, React",
+        "Remoto pero restringido: Remote, USA",
+        "Falta: AWS, Java, MySQL"
       ],
       "market": "abroad"
     },
@@ -20306,7 +20808,7 @@
       "expires_at": null,
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-08",
-      "description": "Jr Solutions Developer - Remote (LATAM)\nLocation: Remote (LATAM), with daily overlap with the team's working hours\nType: Full-Time Contractor (starts with a 3-month trial period)\nPay: $600 USD/month during the 3-month trial period; up to $1,000 USD/month after, based on performance\nTop Requirements:\nHands-on experience building working software with AI coding tools (e.g., Claude, Cursor, ChatGPT, Gemini)\nStrong problem-solving, logical reasoning, and algorithmic thinking\n1-3 years of experience in a technical role, or advanced coursework in Systems Engineering, Computer Engineering, or a related field\nClear English communication to explain technical work and trade-offs\nLanguage: English (CVs in English required)\nABOUT RUVIXX\nRuvixx helps software companies protect their intellectual property and recover revenue from unlicensed use. Our small internal team builds the platforms that our operations teams rely on every day across Latin America, Brazil, and India. The tools you build directly power case management, communications, and compliance workflows for real users.\nWHY JOIN US\nWork directly with the team lead on live internal products used daily across multiple regions.\nGrow your ownership and autonomy over time with monthly performance reviews during your 3-month trial period.\nFlexible, results-focused remote schedule (40 hours/week) that values responsiveness and outcomes over hours online.\nClear compensation progression tied directly to performance.\nWHAT YOU'LL DO\nLearn our internal platforms, codebase, and anti-piracy and compliance operations.\nBuild, fix, and improve internal platform features using AI coding tools such as Claude.\nInvestigate user-reported issues, identify root causes, and propose and implement simple, effective solutions.\nAdapt internal tools to regional and client-specific workflows, business rules, and data structures.\nManage code with Git/GitHub and keep tasks organized and documented in ClickUp.\nCommunicate progress, blockers, and technical trade-offs clearly to your team lead and cross-functional stakeholders.\nWHAT YOU BRING\n1-3 years of experience in a technical role, or advanced coursework in Systems Engineering, Computer Engineering, or a related field.\nHands-on experience building working software with AI tools (Claude, Cursor, ChatGPT, or Gemini), including guiding outputs, reviewing code, and iterating.\nStrong problem-solving and reasoning skills, with a focus on defining the problem clearly before building.\nSolid logical and algorithmic thinking with an understanding of how code and software products work.\nHigh initiative and reliability in a flexible, asynchronous remote environment.\nClear written and spoken English to explain what you built, how it works, and why you made specific choices.\nOpenness to direct feedback and continuous improvement.\nBonus points for:\nTraditional coding experience (e.g., Python or JavaScript).\nExperience with APIs, integrations, or workflow automation.\nFamiliarity with CRMs or project management tools (ClickUp, Jira, Trello, Asana).\nRuvixx is an equal-opportunity employer. We hire based on merit, skill, and fit, and we welcome applicants from all backgrounds.\nPlease mention the word PLEASINGLY and tag RNTIuMjAwLjEwLjEyMg== when applying to show you read the job post completely (#RNTIuMjAwLjEwLjEyMg==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "description": "Jr Solutions Developer - Remote (LATAM)\nLocation: Remote (LATAM), with daily overlap with the team's working hours\nType: Full-Time Contractor (starts with a 3-month trial period)\nPay: $600 USD/month during the 3-month trial period; up to $1,000 USD/month after, based on performance\nTop Requirements:\nHands-on experience building working software with AI coding tools (e.g., Claude, Cursor, ChatGPT, Gemini)\nStrong problem-solving, logical reasoning, and algorithmic thinking\n1-3 years of experience in a technical role, or advanced coursework in Systems Engineering, Computer Engineering, or a related field\nClear English communication to explain technical work and trade-offs\nLanguage: English (CVs in English required)\nABOUT RUVIXX\nRuvixx helps software companies protect their intellectual property and recover revenue from unlicensed use. Our small internal team builds the platforms that our operations teams rely on every day across Latin America, Brazil, and India. The tools you build directly power case management, communications, and compliance workflows for real users.\nWHY JOIN US\nWork directly with the team lead on live internal products used daily across multiple regions.\nGrow your ownership and autonomy over time with monthly performance reviews during your 3-month trial period.\nFlexible, results-focused remote schedule (40 hours/week) that values responsiveness and outcomes over hours online.\nClear compensation progression tied directly to performance.\nWHAT YOU'LL DO\nLearn our internal platforms, codebase, and anti-piracy and compliance operations.\nBuild, fix, and improve internal platform features using AI coding tools such as Claude.\nInvestigate user-reported issues, identify root causes, and propose and implement simple, effective solutions.\nAdapt internal tools to regional and client-specific workflows, business rules, and data structures.\nManage code with Git/GitHub and keep tasks organized and documented in ClickUp.\nCommunicate progress, blockers, and technical trade-offs clearly to your team lead and cross-functional stakeholders.\nWHAT YOU BRING\n1-3 years of experience in a technical role, or advanced coursework in Systems Engineering, Computer Engineering, or a related field.\nHands-on experience building working software with AI tools (Claude, Cursor, ChatGPT, or Gemini), including guiding outputs, reviewing code, and iterating.\nStrong problem-solving and reasoning skills, with a focus on defining the problem clearly before building.\nSolid logical and algorithmic thinking with an understanding of how code and software products work.\nHigh initiative and reliability in a flexible, asynchronous remote environment.\nClear written and spoken English to explain what you built, how it works, and why you made specific choices.\nOpenness to direct feedback and continuous improvement.\nBonus points for:\nTraditional coding experience (e.g., Python or JavaScript).\nExperience with APIs, integrations, or workflow automation.\nFamiliarity with CRMs or project management tools (ClickUp, Jira, Trello, Asana).\nRuvixx is an equal-opportunity employer. We hire based on merit, skill, and fit, and we welcome applicants from all backgrounds.\nPlease mention the word PLEASINGLY and tag RMjAuOS4xNzUuNjg= when applying to show you read the job post completely (#RMjAuOS4xNzUuNjg=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "score": 39,
       "zone": "low",
       "matched": [
@@ -21222,6 +21724,54 @@
       "market": "abroad"
     },
     {
+      "id": "job-71ef10dd",
+      "title": "Senior Software Engineer",
+      "company": "Optum",
+      "location": "Eden Prairie, MN, USA",
+      "remote": true,
+      "work_mode": "remote",
+      "relocation": false,
+      "country": "US",
+      "salary": {
+        "min": 91700.0,
+        "max": 163700.0,
+        "currency": "USD",
+        "period": "yearly"
+      },
+      "url": "https://www.indeed.com/viewjob?jk=4f9b72d9268d4e90",
+      "source": "indeed",
+      "attribution": null,
+      "posted_at": "2026-12-08",
+      "expires_at": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "description": "Our Company\nOptum is a global organization that delivers care, aided by technology to help millions of people live healthier lives. The work you do with our team will directly improve health outcomes by connecting people with the care, pharmacy benefits, and data they need to feel their best. Here, you will find a culture guided by diversity and inclusion, talented peers, comprehensive benefits, and career development opportunities. Come make an impact on the communities we serve as you help us advance health equity on a global scale. Join us to start Caring. Connecting. Growing together.\nPosition Summary\nAs a Senior Software Engineer, you will design and implement new systems and features while modifying and maintaining existing applications across our content supply portfolio to adapt to evolving business and technology needs. Working independently across multiple platforms, you will partner directly with IT management, development teams, and technical delivery teams to drive software change and release management processes, mature the software development lifecycle, and deliver high-quality, timely technology solutions.\nYou'll enjoy the flexibility to telecommute\\* from anywhere within the U.S. as you take on some tough challenges.\nPrimary Responsibilities\nServe as a technical lead directing internal and external development team members while contributing to the ongoing evolution of the content supply portfolio of applications and services\nDesign, develop, modify, implement, and support software components across the full technology stack, ensuring deliverables meet quality standards and deadlines\nDraft responsibilities are presented here for initial review and require final confirmation before posting\nPerform root cause analysis for complex software issues and implement practical, efficient, and permanent technical solutions\nDrive software change and release management processes, establish best practices, and support task planning, estimation, scheduling, and staffing\nEvaluate emerging technologies and vendor packages, and mentor Software Engineers through technical guidance, coaching, and training\nYou'll be rewarded and recognized for your performance in an environment that will challenge you and give you clear direction on what it takes to succeed in your role as well as provide development for other roles you may be interested in.\nRequired Qualifications\n7+ years of professional software development experience with .NET, Java, JavaScript, or Python technologies, alongside 7-8 years of experience across the software development lifecycle\n4+ years of development experience with SQL, SQL Server, SQL Management Studio, and relational database modeling concepts\n4+ years of Web APIs and REST-based communication, including experience with API testing tools such as Postman\n4+ years of proven experience with Visual Studio, VB.NET, and source control systems such as Git or Team Foundation Server, along with familiarity with CI/CD pipelines\nProven analytical and problem-solving skills with the ability to execute software development tasks under established standards with minimal supervision and meet scheduled deadlines\nPreferred Qualifications\nExperience with Large Language Models (LLMs) such as OpenAI or Google Gemini, and familiarity with natural language processing (NLP) techniques\nHands-on experience with AI/ML frameworks (e.g., TensorFlow, PyTorch, Scikit-learn) and cloud-based AI services (e.g., Azure AI, AWS SageMaker, Google Vertex AI)\nThe preferred qualifications listed here are an initial draft and should undergo final review before use\nFamiliarity with deploying and integrating AI/ML models into production systems, including data engineering and model training pipelines\nExposure to ethical AI practices and model evaluation techniques\nAll Telecommuters will be required to adhere to UnitedHealth Group's Telecommuter Policy.\nPay is based on several factors including but not limited to local labor markets, education,…",
+      "score": 37,
+      "zone": "low",
+      "matched": [
+        "ci-cd",
+        "dotnet",
+        "git",
+        "javascript",
+        "python",
+        "sql-server",
+        "vb-net",
+        "azure",
+        "llm"
+      ],
+      "missing": [
+        "java",
+        "aws"
+      ],
+      "reasons": [
+        "Coincidencia parcial de stack: .NET, CI/CD, SQL Server, Python",
+        "Remoto pero restringido: Eden Prairie, MN, USA",
+        "Pide 7+ años de experiencia",
+        "Falta: Java, AWS"
+      ],
+      "market": "abroad"
+    },
+    {
       "id": "job-b48975ef",
       "title": "Analista Desarrollador ERP - NetSuite",
       "company": "MyApps Perú",
@@ -21993,6 +22543,45 @@
       "market": "peru"
     },
     {
+      "id": "job-41320a35",
+      "title": "PowerCenter / Java Developer",
+      "company": "Talan",
+      "location": "Lima Metropolitan Area",
+      "remote": false,
+      "work_mode": "unknown",
+      "relocation": false,
+      "country": "PE",
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4491166508",
+      "source": "linkedin",
+      "attribution": null,
+      "posted_at": "2026-12-08",
+      "expires_at": null,
+      "first_seen": "2026-11-17",
+      "last_seen": "2026-12-08",
+      "description": "Talan – Positive Innovation\nTalan is an international consulting group specializing in innovation and business transformation through technology. With over 7,200 consultants in 21 countries and a turnover of €850M, we are committed to delivering impactful, future-ready solutions.\nTalan at a Glance\nHeadquartered in Paris and operating globally, Talan combines technology, innovation, and empowerment to deliver measurable results for our clients. Over the past 22 years, we’ve built a strong presence in the IT and consulting landscape, and we’re on track to reach €1 billion in revenue this year.\nOur Core Areas of Expertise\nData & Technologies:\nWe design and implement large-scale, end-to-end architecture and data solutions, including data integration, data science, visualization, Big Data, AI, and Generative AI.\nCloud & Application Services:\nWe integrate leading platforms such as SAP, Salesforce, Oracle, Microsoft, AWS, and IBM Maximo, helping clients transition to the cloud and improve operational efficiency.\nManagement & Innovation Consulting:\nWe lead business and digital transformation initiatives through project and change management best practices (PM, PMO, Agile, Scrum, Product Ownership), and support domains such as Supply Chain, Cybersecurity, and ESG/Low-Carbon strategies.\nWe work with major global clients across diverse sectors, including Transport & Logistics, Financial Services, Energy & Utilities, Retail, and Media & Telecommunications.\nJob Description\nWe are looking for a PowerCenter / Java Developer with experience in Informatica PowerCenter and Java to join a technology project involving data integration, application development, and Cloud environments.\nYou will join a technical team and work autonomously on the development, maintenance, and enhancement of applications and data integration processes. You will also collaborate closely with technical teams and users in an international environment.\nKey Responsibilities\nDevelop, maintain, and enhance data integration and data processing solutions using Informatica PowerCenter.\nDesign, develop, and maintain workflows, mappings, and ETL processes.\nDevelop and maintain applications and components using Java.\nAnalyze, troubleshoot, and resolve issues related to existing applications and processes.\nContribute to the evolution and modernization of applications toward Cloud environments, primarily Microsoft Azure.\nIntegrate applications and processes with other systems, databases, and services.\nParticipate throughout the full software development lifecycle, including analysis, development, testing, deployment, and support.\nCollaborate with technical and functional teams, as well as users, to understand requirements and translate them into technical solutions.\nParticipate in follow-up meetings and technical discussions in English when required.\nQualifications\nAt least 2 years of professional experience working with both Java and Informatica PowerCenter.\nProven hands-on experience in development projects using Informatica PowerCenter.\nPractical knowledge of ETL processes, data integration, and data transformation.\nExperience working with relational databases and SQL.\nExperience with projects or applications deployed in Cloud environments.\nKnowledge of or experience with Microsoft Azure.\nStrong analytical, troubleshooting, and problem-solving skills.\nMinimum B2 level of English, with the ability to communicate effectively with users and international teams.\nNice to Have\nAzure services related to application development and integration, such as Azure Functions, App Service, Storage Accounts, Key Vault, or Azure DevOps.\nDevelopment or consumption of REST APIs.\nGit and version control tools.\nDeployment automation.\nAgile/Scrum methodologies.\nExperience working in complex corporate environments, preferably within the financial or banking sector.\nAdditional Information\nWhat do we offer you?\nFull-time or B2B contract\nRemote within CET Time zone.\nPossibility to be part of a…",
+      "score": 35,
+      "zone": "low",
+      "matched": [
+        "azure",
+        "azure-devops",
+        "azure-functions",
+        "git",
+        "key-vault",
+        "rest-api"
+      ],
+      "missing": [
+        "java",
+        "aws"
+      ],
+      "reasons": [
+        "Coincidencia parcial de stack: Azure, Azure DevOps, Azure Functions, git",
+        "Puesto en Perú",
+        "Falta: Java, AWS"
+      ],
+      "market": "peru"
+    },
+    {
       "id": "job-cda140e8",
       "title": "Senior Systems Integration Engineer / HL7",
       "company": "The AES Group",
@@ -22257,45 +22846,6 @@
         "Falta: AWS, Google Cloud, Java"
       ],
       "market": "abroad"
-    },
-    {
-      "id": "job-41320a35",
-      "title": "PowerCenter / Java Developer",
-      "company": "Talan",
-      "location": "Lima Metropolitan Area",
-      "remote": false,
-      "work_mode": "unknown",
-      "relocation": false,
-      "country": "PE",
-      "salary": null,
-      "url": "https://www.linkedin.com/jobs/view/4491166508",
-      "source": "linkedin",
-      "attribution": null,
-      "posted_at": "2026-11-17",
-      "expires_at": null,
-      "first_seen": "2026-11-17",
-      "last_seen": "2026-11-17",
-      "description": "Talan – Positive Innovation\nTalan is an international consulting group specializing in innovation and business transformation through technology. With over 7,200 consultants in 21 countries and a turnover of €850M, we are committed to delivering impactful, future-ready solutions.\nTalan at a Glance\nHeadquartered in Paris and operating globally, Talan combines technology, innovation, and empowerment to deliver measurable results for our clients. Over the past 22 years, we’ve built a strong presence in the IT and consulting landscape, and we’re on track to reach €1 billion in revenue this year.\nOur Core Areas of Expertise\nData & Technologies:\nWe design and implement large-scale, end-to-end architecture and data solutions, including data integration, data science, visualization, Big Data, AI, and Generative AI.\nCloud & Application Services:\nWe integrate leading platforms such as SAP, Salesforce, Oracle, Microsoft, AWS, and IBM Maximo, helping clients transition to the cloud and improve operational efficiency.\nManagement & Innovation Consulting:\nWe lead business and digital transformation initiatives through project and change management best practices (PM, PMO, Agile, Scrum, Product Ownership), and support domains such as Supply Chain, Cybersecurity, and ESG/Low-Carbon strategies.\nWe work with major global clients across diverse sectors, including Transport & Logistics, Financial Services, Energy & Utilities, Retail, and Media & Telecommunications.\nJob Description\nWe are looking for a PowerCenter / Java Developer with experience in Informatica PowerCenter and Java to join a technology project involving data integration, application development, and Cloud environments.\nYou will join a technical team and work autonomously on the development, maintenance, and enhancement of applications and data integration processes. You will also collaborate closely with technical teams and users in an international environment.\nKey Responsibilities\nDevelop, maintain, and enhance data integration and data processing solutions using Informatica PowerCenter.\nDesign, develop, and maintain workflows, mappings, and ETL processes.\nDevelop and maintain applications and components using Java.\nAnalyze, troubleshoot, and resolve issues related to existing applications and processes.\nContribute to the evolution and modernization of applications toward Cloud environments, primarily Microsoft Azure.\nIntegrate applications and processes with other systems, databases, and services.\nParticipate throughout the full software development lifecycle, including analysis, development, testing, deployment, and support.\nCollaborate with technical and functional teams, as well as users, to understand requirements and translate them into technical solutions.\nParticipate in follow-up meetings and technical discussions in English when required.\nQualifications\nAt least 2 years of professional experience working with both Java and Informatica PowerCenter.\nProven hands-on experience in development projects using Informatica PowerCenter.\nPractical knowledge of ETL processes, data integration, and data transformation.\nExperience working with relational databases and SQL.\nExperience with projects or applications deployed in Cloud environments.\nKnowledge of or experience with Microsoft Azure.\nStrong analytical, troubleshooting, and problem-solving skills.\nMinimum B2 level of English, with the ability to communicate effectively with users and international teams.\nNice to Have\nAzure services related to application development and integration, such as Azure Functions, App Service, Storage Accounts, Key Vault, or Azure DevOps.\nDevelopment or consumption of REST APIs.\nGit and version control tools.\nDeployment automation.\nAgile/Scrum methodologies.\nExperience working in complex corporate environments, preferably within the financial or banking sector.\nAdditional Information\nWhat do we offer you?\nFull-time or B2B contract\nRemote within CET Time zone.\nPossibility to be part of a…",
-      "score": 35,
-      "zone": "low",
-      "matched": [
-        "azure",
-        "azure-devops",
-        "azure-functions",
-        "git",
-        "key-vault",
-        "rest-api"
-      ],
-      "missing": [
-        "java",
-        "aws"
-      ],
-      "reasons": [
-        "Coincidencia parcial de stack: Azure, Azure DevOps, Azure Functions, git",
-        "Puesto en Perú",
-        "Falta: Java, AWS"
-      ],
-      "market": "peru"
     },
     {
       "id": "job-29659f4c",
