@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-16T04:55:50Z",
+  "generated_at": "2026-12-16T20:08:09Z",
   "sources": [
     {
       "name": "linkedin",
-      "count": 25,
+      "count": 40,
       "error": "response status code 429 (blocked: use a proxy)"
     },
     {
       "name": "indeed",
-      "count": 52
+      "count": 51
     },
     {
       "name": "google",
@@ -17,7 +17,7 @@
     },
     {
       "name": "remotive",
-      "count": 44
+      "count": 48
     },
     {
       "name": "remoteok",
@@ -470,6 +470,41 @@
       "reasons": [
         "Coincidencia fuerte de stack: .NET, SQL Server, C#, Azure",
         "Cobertura de palabras clave: 89%"
+      ],
+      "market": "abroad"
+    },
+    {
+      "id": "job-2d08d5d2",
+      "title": "Developer .NET Master, Brazil",
+      "company": "CI&T",
+      "location": "Brazil",
+      "remote": false,
+      "work_mode": "unknown",
+      "relocation": false,
+      "country": "BR",
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4501906366",
+      "source": "linkedin",
+      "attribution": null,
+      "posted_at": "2026-12-14",
+      "expires_at": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-16",
+      "description": "At CI&T, we help large enterprises transform the potential of AI into real business impact with AI Deployment, AI-native execution, and tech-integrated business solutions.\nWith 30 years of experience in technological transformation, we accelerate innovation with expertise in Agentic SDLC, Application modernization, Data & AI, Martech and Business strategy.\nWe are 8,000 CI&Ters across more than 25 countries, collaborating to build solutions with real impact. AI is already part of how we work, evolve, and innovate every day.\nWe are looking for a .NET Engineer to join our team and contribute to the development and integration of complex software solutions focused on back-end development. This role will require working closely with a multicultural team spread across Brazil, Colombia, the UK, and the USA, with all communication conducted in English.\nKey Responsibilities:\nDesign, build, and maintain back-end services using C#, ADO.NET, and SQL Server.\nImplement and evolve SOAP and REST APIs, ensuring best practices and versioning standards.\nEnsure service reliability through unit and integration testing, troubleshooting, and root-cause analysis.\nCollaborate on integration between various systems and services, applying software design patterns.\nConduct code reviews and provide mentorship to junior team members.\nStay up to date with emerging technologies and industry trends, applying them to improve existing solutions.\nContribute to CI/CD workflows and best practices to enhance development efficiency.\nRequired Skills and Qualifications:\nStrong experience with .NET Framework and .NET Core in production systems.\nSolid understanding of ADO.NET and SQL Server, with experience in database design and performance tuning.\nHands-on experience with SOAP and RESTful services.\nProficiency in XML serialization/deserialization.\nStrong understanding of software design patterns and best practices.\nEffective communication skills and resilience in fast-paced, multicultural teams.\nAdvanced English proficiency.\nSoft Skills:\nProactive ownership of tasks with a mindset for continuous improvement.\nStrong communication skills across technical and non-technical audiences.\nCollaborative team player who values shared success.\nAbility to adapt to ambiguity and shifting requirements.\nNice-to-Have Skills:\nExperience with cloud platforms, preferably Azure.\nFamiliarity with specification-driven development and agentic approaches to software development.\nExposure to Agile development methodologies.\nIf you are a seasoned back-end developer looking to take on complex challenges in a dynamic environment, we invite you to apply and become a part of our diverse team!\nOur benefits:\n-Health and dental insurance\n-Meal and food allowance\n-Childcare assistance\n-Extended paternity leave\n-Partnership with gyms and health and wellness professionals via Wellhub (Gympass) TotalPass;\nProfit Sharing and Results Participation (PLR);\n-Life insurance\nContinuous learning platform (CI&T University);\n-Discount club\n-Free online platform dedicated to physical, mental, and overall well-being\n-Pregnancy and responsible parenting course\n-Partnerships with online learning platforms\n-Language learning platform\nAnd many more!\nMore details about our benefits here:\nhttps://ciandt.com/br/pt-br/carreiras\nAt CI&T, inclusion starts at the first contact. If you are a person with a disability, it is important\nto present your assessment during the selection process.\n*See which data needs to be included in the report by clicking here*\n.\nThis way, we can ensure the support and accommodations that you deserve.\nIf you do not yet have the assessment, don't worry: we can support you in obtaining it.\nWe have a dedicated Health and Well-being team, inclusion specialists, and affinity groups who will be with you at every stage. Count on us to make this journey side by side.",
+      "score": 91,
+      "zone": "apply",
+      "matched": [
+        "dotnet",
+        "ci-cd",
+        "csharp",
+        "rest-api",
+        "sql-server",
+        "azure"
+      ],
+      "missing": [],
+      "reasons": [
+        "Coincidencia fuerte de stack: .NET, CI/CD, SQL Server, C#",
+        "Cobertura de palabras clave: 94%"
       ],
       "market": "abroad"
     },
@@ -1014,44 +1049,6 @@
       "market": "peru"
     },
     {
-      "id": "job-b5e0de05",
-      "title": "Senior Sitecore Developer - Remote Work",
-      "company": "BairesDev",
-      "location": "Lima, Peru",
-      "remote": true,
-      "work_mode": "remote",
-      "relocation": false,
-      "country": "PE",
-      "salary": null,
-      "url": "https://www.linkedin.com/jobs/view/4497544201",
-      "source": "linkedin",
-      "attribution": null,
-      "posted_at": "2026-12-04",
-      "expires_at": null,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
-      "description": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley.\nOur diverse 4,000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide.\nWhen you apply for this position, you're taking the first step in a process that goes beyond the ordinary. We aim to align your passions and skills with our vacancies, setting you on a path to exceptional career development and success.\nSenior Sitecore Developer at BairesDev\nIn this role, you'll build and maintain features, components, and integrations on a live Sitecore website. You'll work with a collaborative team to deliver new capabilities for marketing users.\nWhat You'll Do:\nBuild new features and components in Sitecore.\nMaintain and improve existing functionality.\nCreate templates and renderings.\nBuild integrations and REST APIs.\nWork with SQL Server data.\nCollaborate with the team through code reviews.\nWhat we are looking for:\n4+ years of Sitecore development, including components, templates, and renderings.\nProficiency in C# and .NET MVC.\nHands-on work with SQL Server.\nKnowledge of REST APIs.\nFamiliarity with Azure DevOps.\nUnderstanding of front-end technologies for renderings, such as HTML, CSS, and JavaScript.\nAdvanced level of English.\nHow we do make your work (and your life) easier:\n100% remote work (from anywhere).\nExcellent compensation in USD or your local currency if preferred\nHardware and software setup for you to work from home.\nFlexible hours: create your own schedule.\nPaid parental leaves, vacations, and holidays.\nInnovative and multicultural work environment: collaborate and learn from the global Top 1% of talent.\nSupportive environment with mentorship, promotions, skill development, and diverse growth opportunities.\nApply now and become part of a global team where your unique talents can truly thrive!",
-      "score": 88,
-      "zone": "apply",
-      "matched": [
-        "azure",
-        "azure-devops",
-        "csharp",
-        "css",
-        "dotnet",
-        "html",
-        "javascript",
-        "rest-api",
-        "sql-server"
-      ],
-      "missing": [],
-      "reasons": [
-        "Coincidencia fuerte de stack: Azure, .NET, Azure DevOps, SQL Server",
-        "Puesto remoto en Perú"
-      ],
-      "market": "peru"
-    },
-    {
       "id": "job-0f088f43",
       "title": "Sitecore Developer - Remote Work",
       "company": "BairesDev",
@@ -1067,7 +1064,7 @@
       "posted_at": "2026-12-04",
       "expires_at": null,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-16",
       "description": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley.\nOur diverse 4,000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide.\nWhen you apply for this position, you're taking the first step in a process that goes beyond the ordinary. We aim to align your passions and skills with our vacancies, setting you on a path to exceptional career development and success.\nSitecore Developer at BairesDev\nIn this role, you'll help build and maintain features, components, and integrations on a live Sitecore website. You'll grow your skills as part of a collaborative team serving marketing users.\nWhat You'll Do:\nBuild new features and components in Sitecore.\nMaintain and improve existing functionality.\nCreate templates and renderings.\nBuild integrations and REST APIs.\nWork with SQL Server data.\nCollaborate with the team through code reviews.\nWhat we are looking for:\n3+ years of Sitecore development, including components, templates, and renderings.\nSolid knowledge of C# and .NET MVC.\nPractical experience with SQL Server.\nKnowledge of REST APIs.\nFamiliarity with Azure DevOps.\nUnderstanding of front-end technologies for renderings, such as HTML, CSS, and JavaScript.\nAdvanced level of English.\nHow we do make your work (and your life) easier:\n100% remote work (from anywhere).\nExcellent compensation in USD or your local currency if preferred\nHardware and software setup for you to work from home.\nFlexible hours: create your own schedule.\nPaid parental leaves, vacations, and holidays.\nInnovative and multicultural work environment: collaborate and learn from the global Top 1% of talent.\nSupportive environment with mentorship, promotions, skill development, and diverse growth opportunities.\nApply now and become part of a global team where your unique talents can truly thrive!",
       "score": 88,
       "zone": "apply",
@@ -2133,6 +2130,37 @@
       "market": "abroad"
     },
     {
+      "id": "job-a51f1e3a",
+      "title": "SSR Full Stack Developer .NET + Angular",
+      "company": "Tsoft",
+      "location": "Lima, Peru",
+      "remote": false,
+      "work_mode": "unknown",
+      "relocation": false,
+      "country": "PE",
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4501174977",
+      "source": "linkedin",
+      "attribution": null,
+      "posted_at": "2026-12-16",
+      "expires_at": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "description": "",
+      "score": 83,
+      "zone": "review",
+      "matched": [
+        "angular",
+        "dotnet"
+      ],
+      "missing": [],
+      "reasons": [
+        "Coincidencia fuerte de stack: .NET, Angular",
+        "Puesto en Perú"
+      ],
+      "market": "peru"
+    },
+    {
       "id": "job-59bc2f56",
       "title": "SR SOFTWARE DEVELOPER - .NET / ANGULAR - 36461",
       "company": "Bosch Brasil",
@@ -2988,19 +3016,19 @@
       "market": "abroad"
     },
     {
-      "id": "job-df00b563",
-      "title": "Senior Software Engineer (.NET/C#)",
-      "company": "Solvo Global Careers",
-      "location": "Mexico City, Mexico",
+      "id": "job-5ba115fa",
+      "title": "Desenvolvedor Full Stack .NET C#",
+      "company": "Jobbol",
+      "location": "São Paulo, São Paulo, Brazil",
       "remote": false,
       "work_mode": "unknown",
       "relocation": false,
-      "country": "MX",
+      "country": "BR",
       "salary": null,
-      "url": "https://www.linkedin.com/jobs/view/4500767037",
+      "url": "https://www.linkedin.com/jobs/view/4501903284",
       "source": "linkedin",
       "attribution": null,
-      "posted_at": "2026-12-15",
+      "posted_at": "2026-12-14",
       "expires_at": null,
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
@@ -3931,7 +3959,7 @@
       "url": "https://www.linkedin.com/jobs/view/4490701598",
       "source": "linkedin",
       "attribution": null,
-      "posted_at": "2026-12-13",
+      "posted_at": "2026-12-14",
       "expires_at": null,
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-16",
@@ -5388,6 +5416,38 @@
       "market": "peru"
     },
     {
+      "id": "job-c1a4c167",
+      "title": "Programador en .NET San Borja",
+      "company": "DINET, Operador Logístico",
+      "location": "San Borja, Peru",
+      "remote": false,
+      "work_mode": "unknown",
+      "relocation": false,
+      "country": "PE",
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4503085860",
+      "source": "linkedin",
+      "attribution": null,
+      "posted_at": "2026-12-16",
+      "expires_at": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "description": "Somos el Operador Logístico del Grupo Sandoval. Contamos con más de 32 años de trayectoria y con un reconocido prestigio en el mercado nacional, brindando servicios de tercerización de operaciones logísticas a lo largo de los diferentes procesos de la cadena de abastecimiento. Desarrollamos y ofrecemos las mejores soluciones personalizadas a las operaciones de nuestros clientes.\nDinet se encuentra actualmente en busca de un\nProgramador .Net\npara realizar las siguientes funciones:\nConstruir programas basado en estándares de codificación, uso de lenguajes y de organización de los datos.\nMantener los estándares de análisis y desarrollo de las aplicaciones\nResponsable de la construcción de los aplicativos.\nParticipar en la definición de la funcionalidad del prototipo y de los aplicativos\nNuestro Candidato Ideal\nEstudios técnicos concluidos en Computación o universitarios en Ingeniería de Sistemas\nExperiencia mayor a 2 años en puestos similares (con certificado de trabajo).\nExperiencia en framework .NET con MVC y/o C#\nUbicación: San Borja, Lima\nBeneficios\nBeneficios de Ley desde el primer día\nEps cubierto al 50%\nTarjeta de alimentos\nConvenios corporativos",
+      "score": 72,
+      "zone": "review",
+      "matched": [
+        "dotnet",
+        "csharp"
+      ],
+      "missing": [],
+      "reasons": [
+        "Coincidencia fuerte de stack: .NET, C#",
+        "Puesto en Perú",
+        "La oferta trae pocos detalles técnicos"
+      ],
+      "market": "peru"
+    },
+    {
       "id": "job-d7f8dad0",
       "title": "Mid-level Software Engineer (C#/.NET, Azure)",
       "company": "Coleman Research",
@@ -6381,7 +6441,7 @@
       "posted_at": "2026-12-14",
       "expires_at": null,
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Full Stack Developer (.NET + Angular) based in Brazil.\nOwn applications from end to end, from the user interface to the database, in a role that brings agentic AI into real software. You will build Angular experiences, design .NET services, shape SQL Server data and automate testing. Your work will connect existing AI models with application workflows to power features such as chat and recommendations. Cloud deployment, security and software quality are all part of your scope. You will collaborate with design and DevOps while keeping broad technical ownership. It is an ideal opportunity for a versatile developer who enjoys moving across the full stack.\nAccountabilities\nBuild the front end: Develop responsive, accessible Angular applications and reusable components, including routing, state management and REST API integration.\nDevelop back-end services: Design secure, maintainable .NET (C#) APIs and services using REST or gRPC and clean architecture principles.\nManage data: Design and optimize SQL Server databases, stored procedures, queries, indexes and ETL (data integration) processes, including data for AI workflows.\nIntegrate agentic AI: Connect AI and large language model (LLM) services, and build Python orchestration services using frameworks such as LangChain or Semantic Kernel.\nCreate AI features: Build interfaces such as chat tools, recommendation panels and agent monitoring dashboards.\nEnsure quality: Write unit, integration and Playwright end-to-end tests, and develop strategies to validate AI agent behaviour and outputs.\nDeploy and maintain: Manage services on AWS and/or Google Cloud, work with DevOps, and contribute to code reviews, CI/CD pipelines and release quality controls.\nRequirements\nAt least 7 years of professional experience in .NET/C# API and back-end development.\nAt least 7 years of SQL Server experience, including database design and performance tuning.\nAt least 3 years of hands-on Angular development, including component architecture, state management and REST APIs.\nAt least 2 years building or integrating agentic AI workflows with existing AI/LLM APIs.\nPractical experience with agent frameworks or custom orchestration, and proficiency in Python.\nExperience with Playwright or a similar tool, and with unit and integration testing.\nHands-on experience with AWS and/or Google Cloud.\nStrong REST API design and service integration knowledge, with excellent problem-solving skills.\nDemonstrated ability to own features across the full stack without relying on specialist handoffs.\nPreferred: Experience with LLM APIs such as OpenAI, Claude or Bedrock, vector databases, retrieval-augmented generation (RAG), Docker or Kubernetes, prompt engineering, agent evaluation tools or application modernization.\nHow Jobgether Works\nWe use an\nAI-powered matching process\nto ensure your application is reviewed quickly, objectively, and fairly against the role's core requirements. Our system identifies the top-fitting candidates, and this shortlist is then shared directly with the hiring company. The final decision and next steps (interviews, assessments) are managed by their internal team.\nWe appreciate your interest and wish you the best!\nWhy Apply Through Jobgether?\nData Privacy Notice:\nBy submitting your application, you acknowledge that Jobgether will process your personal data to evaluate your candidacy and share relevant information with the hiring employer. This processing is based on legitimate interest and pre-contractual measures under applicable data protection laws (including GDPR). You may exercise your rights (access, rectification, erasure, objection) at any time.\nWe may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification…",
       "score": 69,
       "zone": "low",
@@ -8394,6 +8454,57 @@
       "market": "abroad"
     },
     {
+      "id": "job-b50ea0d3",
+      "title": "Software Developer, .NET or TypeScript, fully remote",
+      "company": "NIBA Consulting",
+      "location": "Remote, USA",
+      "remote": true,
+      "work_mode": "remote",
+      "relocation": false,
+      "country": "US",
+      "salary": {
+        "min": 40000.0,
+        "max": 60000.0,
+        "currency": "USD",
+        "period": "yearly"
+      },
+      "url": "https://www.indeed.com/viewjob?jk=2a08b5d0bb3ead91",
+      "source": "indeed",
+      "attribution": null,
+      "posted_at": "2026-12-16",
+      "expires_at": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "description": "About the company\nWe are a US company that supplies, maintains and replaces critical power equipment such as UPS systems, batteries and transformers, including under contracts with public agencies. We are building our own software: an operations app, a warehouse system, device monitoring and AI tools.\nThe role\nWe are hiring two full-stack engineers, full time, as our own employees. Both jobs are fully remote. You build our software with Claude Code (Codex works too): you plan the work with your agents, build it, write the tests and ship it to production. Day to day, that means new features, bug fixes, connecting our applications with each other and with outside services, and keeping what runs in production stable and secure. You also help design and build the whole setup behind it: the CI/CD pipeline, automated tests on every change, test environments and one-step releases to production.\nRole 1: .NET and Azure\nYou work on our operations app, starting with a list of changes to how it handles deals, contracts and renewals, job status, quotes, products and invoices. The app is connected to our CRM and our accounting software. Later you build our warehouse system in the same stack: stock, picking and barcodes.\nSeveral years with C# and .NET (ASP.NET Core, Entity Framework), SQL Server, React and Azure (App Service, Static Web Apps, Azure SQL, Key Vault).\nTests with xUnit and Playwright.\nEnough TypeScript to connect the app with our other applications.\nA plus: HubSpot or QuickBooks APIs, or inventory and warehouse software.\nRole 2: TypeScript, devices and AI\nYou work on everything outside the operations app: a monitoring system that reads live data from UPS units, AI agents that review our documents, and more tools for the AI system that prepares our bids.\nTypeScript, Next.js/React, Node.js, PostgreSQL, Azure and GitHub Actions.\nTests with Vitest and Playwright.\nReading data off devices: SNMP, Modbus, UPS network cards.\nBuilding AI agents and agentic workflows.\nNice to have: electrical engineering, or hands-on work with UPS units, batteries or data-center power.\nWhat both roles need\nVery fluent in Claude Code or Codex: orchestrating agents and large workflows, planning the work, and setting up hooks, guards and permissions.\nReal full-stack experience: front end, back end, databases, cloud and CI/CD. You have designed and run a CI/CD pipeline before.\nTests as a habit: every change ships with its tests.\nFluent English.\nA passport, and the ability to travel to the US.\nBased in Europe or the US.\nWhat you get\n$40,000 to $60,000 a year.\nA MacBook and two Claude Max plans.\nFull time and fully remote.\nHow we choose\nThe process includes a short practical test.\nHow to apply\nEmail jobs@nibaconsulting.com. We only accept applications by email.\nSend your CV and tell us which role you want (1 or 2). You can also add your GitHub or LinkedIn and tell us what you have already built with Claude Code or Codex.\nBenefits:\nFlexible schedule\nWork Location: Remote",
+      "score": 64,
+      "zone": "low",
+      "matched": [
+        "dotnet",
+        "typescript",
+        "aspnet-core",
+        "azure",
+        "ci-cd",
+        "csharp",
+        "entity-framework",
+        "github-actions",
+        "key-vault",
+        "nextjs",
+        "nodejs",
+        "playwright",
+        "postgresql",
+        "react",
+        "sql-server",
+        "vitest",
+        "xunit"
+      ],
+      "missing": [],
+      "reasons": [
+        "Coincidencia fuerte de stack: .NET, TypeScript, Azure, CI/CD",
+        "Remoto pero restringido: Remote, USA"
+      ],
+      "market": "abroad"
+    },
+    {
       "id": "job-f109a464",
       "title": "Icertis Developer",
       "company": "Garni software",
@@ -9225,6 +9336,98 @@
       "market": "abroad"
     },
     {
+      "id": "job-0e7c124c",
+      "title": "Desarrollador Fullstack .Net",
+      "company": "EVOL (TSnet)",
+      "location": "Lima, Peru",
+      "remote": false,
+      "work_mode": "unknown",
+      "relocation": false,
+      "country": "PE",
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4503235429",
+      "source": "linkedin",
+      "attribution": null,
+      "posted_at": "2026-12-16",
+      "expires_at": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "description": "",
+      "score": 63,
+      "zone": "low",
+      "matched": [
+        "dotnet"
+      ],
+      "missing": [],
+      "reasons": [
+        "Coincidencia fuerte de stack: .NET",
+        "Puesto en Perú",
+        "La oferta trae pocos detalles técnicos"
+      ],
+      "market": "peru"
+    },
+    {
+      "id": "job-0bdc12bb",
+      "title": "Líder Técnico .NET",
+      "company": "Tsoft",
+      "location": "Lima, Peru",
+      "remote": false,
+      "work_mode": "unknown",
+      "relocation": false,
+      "country": "PE",
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4501197842",
+      "source": "linkedin",
+      "attribution": null,
+      "posted_at": "2026-12-16",
+      "expires_at": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "description": "",
+      "score": 63,
+      "zone": "low",
+      "matched": [
+        "dotnet"
+      ],
+      "missing": [],
+      "reasons": [
+        "Coincidencia fuerte de stack: .NET",
+        "Puesto en Perú",
+        "La oferta trae pocos detalles técnicos"
+      ],
+      "market": "peru"
+    },
+    {
+      "id": "job-3d17a13c",
+      "title": "Senior .NET Software Engineer",
+      "company": "EPAM Systems",
+      "location": "Argentina",
+      "remote": false,
+      "work_mode": "unknown",
+      "relocation": false,
+      "country": "AR",
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4502152892",
+      "source": "linkedin",
+      "attribution": null,
+      "posted_at": "2026-12-16",
+      "expires_at": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "description": "",
+      "score": 63,
+      "zone": "low",
+      "matched": [
+        "dotnet"
+      ],
+      "missing": [],
+      "reasons": [
+        "Coincidencia fuerte de stack: .NET",
+        "La oferta trae pocos detalles técnicos"
+      ],
+      "market": "abroad"
+    },
+    {
       "id": "job-21aeb1fe",
       "title": "Developer .NET Master",
       "company": "Jobgether",
@@ -9295,6 +9498,36 @@
       "market": "abroad"
     },
     {
+      "id": "job-3edbd03c",
+      "title": "Backend Developer Sr. (.NET)",
+      "company": "Flux IT",
+      "location": "Greater Buenos Aires",
+      "remote": false,
+      "work_mode": "unknown",
+      "relocation": false,
+      "country": null,
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4499987751",
+      "source": "linkedin",
+      "attribution": null,
+      "posted_at": "2026-12-14",
+      "expires_at": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "description": "",
+      "score": 63,
+      "zone": "low",
+      "matched": [
+        "dotnet"
+      ],
+      "missing": [],
+      "reasons": [
+        "Coincidencia fuerte de stack: .NET",
+        "La oferta trae pocos detalles técnicos"
+      ],
+      "market": "abroad"
+    },
+    {
       "id": "job-ee3a3a71",
       "title": "Desenvolvedor full stack (.NET)",
       "company": "Ewave do Brasil",
@@ -9311,36 +9544,6 @@
       "expires_at": null,
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "description": "",
-      "score": 63,
-      "zone": "low",
-      "matched": [
-        "dotnet"
-      ],
-      "missing": [],
-      "reasons": [
-        "Coincidencia fuerte de stack: .NET",
-        "La oferta trae pocos detalles técnicos"
-      ],
-      "market": "abroad"
-    },
-    {
-      "id": "job-2d08d5d2",
-      "title": "Developer .NET Master, Brazil",
-      "company": "CI&T",
-      "location": "Brazil",
-      "remote": false,
-      "work_mode": "unknown",
-      "relocation": false,
-      "country": "BR",
-      "salary": null,
-      "url": "https://www.linkedin.com/jobs/view/4501906366",
-      "source": "linkedin",
-      "attribution": null,
-      "posted_at": "2026-12-14",
-      "expires_at": null,
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
       "description": "",
       "score": 63,
       "zone": "low",
@@ -12013,6 +12216,38 @@
       "market": "abroad"
     },
     {
+      "id": "job-b5e0de05",
+      "title": "Senior Sitecore Developer - Remote Work",
+      "company": "BairesDev",
+      "location": "Lima, Peru",
+      "remote": true,
+      "work_mode": "remote",
+      "relocation": false,
+      "country": "PE",
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4502153447",
+      "source": "linkedin",
+      "attribution": null,
+      "posted_at": "2026-12-16",
+      "expires_at": null,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-16",
+      "description": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley.\nOur diverse 4,000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide.\nWhen you apply for this position, you're taking the first step in a process that goes beyond the ordinary. We aim to align your passions and skills with our vacancies, setting you on a path to exceptional career development and success.\nSenior Sitecore Developer at BairesDev\nAs a Senior Sitecore Developer, you will act as a technical leader in crafting and scaling enterprise-grade digital experience platforms. You will serve as a link between complex business requirements and high-performance content management solutions, ensuring seamless multi-site delivery.\nWhat You'll Do:\nArchitect and implement sophisticated Sitecore CMS solutions following Helix principles to ensure modularity and scalability.\nDevelop custom components, templates, and layouts using .NET and C# to deliver personalized user journeys.\nOversee the technical integrity of multi-site ecosystems, managing shared resources and platform stability.\nCollaborate with stakeholders and cross-functional teams to translate digital strategies into robust technical blueprints.\nDrive the optimization of digital experience platforms to enhance engagement, performance, and enterprise security.\nWhat we are looking for:\n4+ years of experience in Software Engineering or Web Development.\nProven expertise in developing and maintaining Sitecore CMS implementations.\nProficiency in C#, .NET, and Sitecore Helix architecture.\nHands-on experience managing multi-site delivery and content management systems.\nStrong understanding of digital experience platforms and enterprise-level application development.\nAdvanced proficiency in English.\nHow we do make your work (and your life) easier:\n100% remote work (from anywhere).\nExcellent compensation in USD or your local currency if preferred\nHardware and software setup for you to work from home.\nFlexible hours: create your own schedule.\nPaid parental leaves, vacations, and holidays.\nInnovative and multicultural work environment: collaborate and learn from the global Top 1% of talent.\nSupportive environment with mentorship, promotions, skill development, and diverse growth opportunities.\nApply now and become part of a global team where your unique talents can truly thrive!",
+      "score": 59,
+      "zone": "low",
+      "matched": [
+        "csharp",
+        "dotnet"
+      ],
+      "missing": [],
+      "reasons": [
+        "Coincidencia fuerte de stack: .NET, C#",
+        "Puesto remoto en Perú",
+        "La oferta trae pocos detalles técnicos"
+      ],
+      "market": "peru"
+    },
+    {
       "id": "job-27dd4a04",
       "title": "Individual Marketplace (IMT) Full Stack Engineer",
       "company": "UST",
@@ -14375,7 +14610,7 @@
       "posted_at": "2026-12-14",
       "expires_at": null,
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "description": "Full-Stack Software Developer – AI-Enabled Development\nCompany: Denali Data Systems, Inc.\nExperience Level: Mid-Level | 5+ Years\nWork Arrangement: Fully Remote -Candidates may reside anywhere within the United States.\nEngagement Type: Contract with the potential to transition to a full-time position.\nReports To: Senior Software Developer / IT Manager\nAbout Denali Data Systems\nFounded in 1997, Denali Data Systems is a woman-owned technology company that partners with organizations to solve complex business and operational challenges through secure, intuitive, and customized software solutions.\nWith more than 650 projects completed, our team brings nearly three decades of experience supporting government, research, higher education, and business organizations.\nWe are building on our proven CORE application development foundation and embracing AI-enabled engineering to transform how complex business applications are designed, developed, modernized, and supported.\nAt Denali, we value problem-solving, innovation, continuous improvement, and delivering the best possible technology solutions for our customers.\nAbout the Opportunity\nDenali Data Systems is seeking a Full-Stack Software Developer who is passionate about technology, enjoys solving complex problems, embraces AI-assisted software development, and is looking for an opportunity to grow professionally.\nYou will work alongside experienced software developers to design, develop, modernize, and support complex, database-driven business applications.\nThis opportunity is ideal for a developer with a strong technical foundation who is eager to expand their expertise, contribute to meaningful projects, learn from experienced engineers, and progressively take on greater technical responsibility.\nYou will receive mentorship and training in Denali's CORE application development foundation, modern software architecture, development standards, security practices, and AI-enabled engineering workflows.\nAs a member of a small, collaborative team, you will have the opportunity to contribute across multiple aspects of the software development lifecycle.\nKey Responsibilities\nDesign, develop, enhance, and maintain secure, scalable, database-driven business applications.\nDevelop responsive user interfaces, backend application services, REST APIs, and relational database solutions.\nWork with C#, .NET, React, SQL Server, and related technologies.\nParticipate in legacy application modernization, system integration, and data migration initiatives.\nSupport existing production applications, investigate issues, troubleshoot defects, and implement enhancements.\nLeverage AI coding assistants and agents to improve development efficiency, code quality, testing, and documentation.\nReview, validate, test, and maintain both human-written and AI-generated code.\nParticipate in requirements analysis, technical planning, development estimation, and code reviews.\nDevelop unit and integration tests and collaborate with quality assurance throughout the development lifecycle.\nContribute to technical documentation, database documentation, and knowledge-sharing initiatives.\nCollaborate with developers, project managers, business analysts, and quality assurance team members.\nFollow established software engineering, cybersecurity, and data protection standards.\nCommunicate progress, risks, technical challenges, and potential solutions proactively.\nContinuously develop technical skills and contribute to improvements in engineering practices.\nRequired Qualifications\nCandidates must be legally authorized to work in the United States without current or future employment visa sponsorship. Denali Data Systems is unable to provide employment visa sponsorship.\nMinimum of five years of professional software development experience working on complex business applications.\nStrong experience with C# and .NET application development.\nExperience with React and JavaScript or TypeScript.\nStrong understanding of HTML, CSS, and…",
       "score": 56,
       "zone": "low",
@@ -15854,6 +16089,48 @@
         "Coincidencia fuerte de stack: .NET, Angular, C#, CSS",
         "Remoto pero restringido: Remote (United States)",
         "Falta: MySQL"
+      ],
+      "market": "abroad"
+    },
+    {
+      "id": "job-c6c769de",
+      "title": "Senior Software Development Engineer - Integrations",
+      "company": "Delinea",
+      "location": "Remote, USA",
+      "remote": true,
+      "work_mode": "remote",
+      "relocation": false,
+      "country": "US",
+      "salary": {
+        "min": 145000.0,
+        "max": 160000.0,
+        "currency": "USD",
+        "period": "yearly"
+      },
+      "url": "https://www.indeed.com/viewjob?jk=531d4c59263bd404",
+      "source": "indeed",
+      "attribution": null,
+      "posted_at": "2026-12-16",
+      "expires_at": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "description": "Location\n------------\nU.S. Remote\nEmployment Type\n-------------------\nFull time\nLocation Type\n-----------------\nRemote\nDepartment\n--------------\nEngineering\nCompensation\n----------------\nEstimated Base Salary $145K – $160K • Offers Equity • Offers Bonus\n*Compensation at Delinea*\n-----------------------------\nWe are committed to fair and equitable pay. Compensation for this role is typically within the posted range; however, actual pay may vary based on experience, skills, business needs, and location.\nWe consider the scope of the role, individual experience, and contribution when determining compensation.\nEligible team members may also participate in performance-based bonus plans or role-based incentive programs. Details will be shared during the hiring process.\nAbout Delinea:\nDelinea is the identity security platform that continuously controls what AI agents, humans and machines can do and for how long. It extends privileged access management from the point of access to the moment of action, using just-in-time authorization to reduce standing privilege across on-premises, multi-cloud and short-lived infrastructure, without adding friction for legitimate users. Delinea provides visibility across every identity type, scores the risk each one carries, and preserves the context behind access decisions, making them auditable and defensible. It supports both static and ephemeral access, letting teams apply Zero Standing Privilege where risk demands it without replacing existing infrastructure.\nSummary:\nSenior Software Engineer and Technical Owner of platform integration. Gaining a deep understanding of the technology and systems underpinning the service, enabling the ability to troubleshoot issues, evaluate changes, and make informed technical decisions.\nWhat You'll Do:\nDesign, maintain, and deploy scalable and highly available cloud-based applications using C#/.NET and client-installed agents\nImplement and maintain high standards of software quality and security, regularly reviewing code and processes to drive improvements.\nFacilitate collaboration with other departments, such as product management, architecture and customer support, to incorporate user feedback into product development.\nUsing Scrum processes, collaborate with cross-functional teams (PM, UX, Dev) to understand requirements, propose technical solutions, and contribute to architectural decisions.\nOptimize applications and infrastructure for performance, scalability, and cost efficiency.\nTroubleshoot and resolve cloud-production issues, ensuring the reliability and availability of our systems. Working with support and the customer to resolve issues.\nLook for ways to improve the development and automation processes (code quality, E2E testing, security scans, etc.), monitoring, and tiered incidence response.\nMentor and provide technical guidance to other engineers, fostering a culture of continuous learning and growth.\nFoster a culture of continuous learning and development, encouraging the team to stay updated with the latest industry trends and technologies relevant to Privilege Access Management.\nContribute to and improve the code, tooling, and techniques that are shared across Platform teams.\nWhat You'll Need:\n7+ years of professional experience working as a software engineer with a minimum of 3+ years as Software Design and Architecture, with a focus on .NET development.\nStrong problem-solving skills and the ability to troubleshoot and resolve complex technical issues and learn large code base.\nWith 600+ integrations in various technology stack - the candidate should be a polyglot developer. Ready to work on wide range of programming languages (Python, Go, Erlang, JS, Typescript etc.,) with a decent fluency level.\nProficiency in C#, .NET Core development with a bonus for significant Azure Cloud tech stack development experience.\nExperience with Azure DevOps practices, CI/CD pipelines, unit testing, and automation testing.\nFamiliarity with cloud security…",
+      "score": 54,
+      "zone": "low",
+      "matched": [
+        "azure",
+        "azure-devops",
+        "ci-cd",
+        "csharp",
+        "dotnet",
+        "python",
+        "typescript"
+      ],
+      "missing": [],
+      "reasons": [
+        "Coincidencia fuerte de stack: Azure, .NET, TypeScript, Azure DevOps",
+        "Remoto pero restringido: Remote, USA",
+        "Pide 7+ años de experiencia"
       ],
       "market": "abroad"
     },
@@ -18740,6 +19017,45 @@
       "market": "abroad"
     },
     {
+      "id": "job-7d782f98",
+      "title": "Enterprise Applications Engineer Healthcare",
+      "company": "Liberty Dental Plan Careers",
+      "location": "OK, USA",
+      "remote": true,
+      "work_mode": "remote",
+      "relocation": false,
+      "country": "US",
+      "salary": {
+        "min": 93000.0,
+        "max": 110000.0,
+        "currency": "USD",
+        "period": "yearly"
+      },
+      "url": "https://www.indeed.com/viewjob?jk=0a6848d181c89a83",
+      "source": "indeed",
+      "attribution": null,
+      "posted_at": "2026-12-16",
+      "expires_at": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "description": "Liberty Dental Plan is seeking an experienced Enterprise Applications Engineer to support, maintain, and improve business-critical applications across Microsoft Azure, Windows Server, IIS, and on-premises environments.\n----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------\nBuild, Support, Troubleshoot, and Improve the Applications That Keep Our Business Moving\nAre you a hands-on problem solver who enjoys investigating complex technical issues and finding solutions?\nThis role is ideal for someone who enjoys technical troubleshooting, takes ownership of application issues, and drives solutions from investigation through resolution.\nAbout Liberty Dental Plan\nAt Liberty Dental Plan, we're committed to improving access to quality dental care. Our collaborative, mission-driven culture empowers employees to make a meaningful impact while growing their careers.\nAbout the Role\nAs an Enterprise Applications Engineer, you'll maintain, troubleshoot, and improve enterprise applications across cloud and on-premises environments.\nYou'll work with Microsoft Azure, IIS, Windows Server, .NET, SQL Server, APIs, and secure file-transfer technologies to resolve technical issues, support deployments, and improve application reliability.\nThis is a hands-on application engineering and support role, not primarily a software development position. We're looking for someone who can investigate systems, identify root causes, implement solutions, and prevent recurring issues.\nWhat You'll Do\nApplication Support & Troubleshooting\nInvestigate and resolve complex application issues, analyze logs, and perform root-cause analysis.\nMonitor application performance, troubleshoot system dependencies, and implement corrective solutions.\nMaintain business-critical applications across production and nonproduction environments.\nAzure, Windows & IIS Administration\nDeploy, configure, support, and troubleshoot applications and APIs within Microsoft Azure.\nAdminister and troubleshoot IIS, Windows services, authentication, certificates, permissions, and application connectivity.\nSupport applications across cloud and on-premises environments.\nApplication Engineering & Integrations\nMaintain and troubleshoot .NET applications, SQL Server integrations, REST APIs, and web applications.\nSupport application releases, upgrades, patches, deployments, and configuration changes.\nCollaborate with developers and vendors to resolve defects and improve application functionality.\nSecure File Transfer & Collaboration\nSupport secure file transfers using FTP, SFTP, FTPS, and managed file-transfer technologies such as MOVEit.\nTroubleshoot integration failures, connectivity issues, and access permissions.\nPartner with IT teams, business stakeholders, and vendors to improve application reliability and operational processes.\nRequired Qualifications\nBachelor's degree in Computer Science, Software Engineering, or a related field.\nMinimum of 4 years of related IT experience, including enterprise application support or engineering.\nHands-on experience supporting and troubleshooting enterprise applications in production environments.\nExperience deploying, configuring, or troubleshooting applications and APIs within Microsoft Azure.\nHands-on experience administering and troubleshooting Microsoft IIS and Windows-based applications.\nExperience maintaining or supporting .NET applications.\nWorking knowledge of SQL Server or comparable relational databases.\nUnderstanding of REST APIs, web applications, authentication, and system integrations.\nExperience supporting application deployments, upgrades, and configuration changes.\nStrong troubleshooting, root-cause analysis, problem-solving, and communication skills.\nPreferred Qualifications\nHealthcare payer experience strongly preferred, including dental insurance, health plans, managed care,…",
+      "score": 49,
+      "zone": "low",
+      "matched": [
+        "azure",
+        "dotnet",
+        "rest-api",
+        "sql-server"
+      ],
+      "missing": [],
+      "reasons": [
+        "Coincidencia fuerte de stack: Azure, .NET, SQL Server, REST APIs",
+        "Remoto pero restringido: OK, USA",
+        "La oferta trae pocos detalles técnicos"
+      ],
+      "market": "abroad"
+    },
+    {
       "id": "job-f6dcd016",
       "title": "Senior Full Stack Developer",
       "company": "UST",
@@ -19686,19 +20002,19 @@
       "id": "job-3332042f",
       "title": ".NET Software Engineer - Remote Work",
       "company": "INDI Staffing Services",
-      "location": "Rio de Janeiro, Brazil",
+      "location": "Antioquia, Colombia",
       "remote": true,
       "work_mode": "remote",
       "relocation": false,
-      "country": "BR",
+      "country": "CO",
       "salary": null,
-      "url": "https://www.linkedin.com/jobs/view/4494618968",
+      "url": "https://www.linkedin.com/jobs/view/4503079766",
       "source": "linkedin",
       "attribution": null,
-      "posted_at": "2026-11-25",
+      "posted_at": "2026-12-16",
       "expires_at": null,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-12-16",
       "description": "At INDI, we're passionate about empowering individuals and businesses worldwide. Our cutting-edge recruiters connect leading companies with top talent, fostering a dynamic environment where innovation thrives. Join us in shaping the future of work.\nOverview of the role\nThe .NET Software Engineer position involves developing and maintaining robust software applications using the .NET framework to deliver reliable solutions that meet business objectives. This role requires building scalable backend systems, collaborating with cross-functional teams, and implementing best practices throughout the software development lifecycle while ensuring optimal performance and reliability.\nKey responsibilities\nDesigning, developing, and maintaining .NET applications and services.\nWriting clean, efficient code following .NET best practices and coding standards.\nCollaborating with team members to gather requirements and implement solutions.\nBuilding and integrating APIs, databases, and third-party services.\nParticipating in code reviews and contributing to continuous improvement initiatives.\nDebugging and troubleshooting applications to ensure optimal performance and reliability.\nRequirements\n.NET Development: 3+ years of hands-on experience with .NET development.\nProgramming Languages: Strong knowledge of C# and the .NET framework.\nWeb Frameworks: Experience with web development frameworks such as ASP.NET or .NET Core.\nDatabase Knowledge: Familiarity with SQL databases and data modeling concepts.\nDevelopment Principles: Understanding of software development principles and design patterns.\nLanguage Proficiency: Advanced level of English.\nBenefits:\nFlexibility: Choose where and how you work for enhanced creativity and innovation.\nTailored Compensation: Personalize your earnings to suit your financial goals.\nTech-Driven Tools: Access cutting-edge resources for seamless collaboration and productivity.\nAutonomous Workflow: Take control of your schedule to achieve work-life balance.\nWell-being: Enjoy generous leave policies for rest and rejuvenation.\nDiversity & Inclusion: Thrive in a diverse and inclusive environment.\nCollaboration: Engage with industry leaders for collective growth.\nDevelopment: Access mentorship and growth opportunities for continuous advancement.\nIf you are interested in being part of a team composed of the best professionals and working 100% goal-oriented in an innovative environment, but with the structure and resources of a multinational market leader, do not hesitate to apply!",
       "score": 48,
       "zone": "low",
@@ -19709,7 +20025,39 @@
       "missing": [],
       "reasons": [
         "Coincidencia fuerte de stack: .NET, C#",
-        "Remoto pero restringido: Rio de Janeiro, Brazil",
+        "Remoto pero restringido: Antioquia, Colombia",
+        "La oferta trae pocos detalles técnicos"
+      ],
+      "market": "abroad"
+    },
+    {
+      "id": "job-8951b845",
+      "title": "Ingeniero de Software .NET - Trabajo Remoto",
+      "company": "BairesDev",
+      "location": "Torreon Metropolitan Area",
+      "remote": true,
+      "work_mode": "remote",
+      "relocation": false,
+      "country": null,
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4501239330",
+      "source": "linkedin",
+      "attribution": null,
+      "posted_at": "2026-12-14",
+      "expires_at": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "description": "En BairesDev® llevamos 15 años liderando proyectos de tecnología para clientes como Google, Rolls-Royce y las startups más innovadoras de Silicon Valley. Actualmente, contamos con un equipo de 4000 profesionales conformado por el top 1% de la industria trabajando de forma remota desde más de 50 países.\nAl postularte a esta vacante, estarás dando el primer paso en un proceso que va más allá de lo convencional: Buscaremos conocer en profundidad tus habilidades, intereses y expectativas con el objetivo de realizar una búsqueda personalizada y encontrar el rol ideal para ti en BairesDev.\nIngeniero de Software (.NET) en BairesDev\nDesarrolla y mantiene aplicaciones .NET que entregan soluciones para cumplir los objetivos de negocio. Construirás sistemas backend escalables, colaborarás con equipos multifuncionales e implementarás mejores prácticas a lo largo del ciclo de vida de desarrollo de software.\nQué Harás:\nDiseñar, desarrollar y mantener aplicaciones y servicios .NET.\nEscribir código limpio y eficiente, siguiendo las mejores prácticas de .NET y los estándares de programación.\nConstruir e integrar APIs, bases de datos y servicios de terceros.\nColaborar con miembros del equipo para recopilar requisitos e implementar soluciones.\nParticipar en revisiones de código y contribuir a iniciativas de mejora continua.\nHacer debug y optimizar aplicaciones para garantizar la performance y la confiabilidad.\nQué Buscamos:\n3+ años de experiencia en desarrollo .NET.\nSólido conocimiento de C# y del framework .NET.\nExperiencia con frameworks de desarrollo web como ASP.NET o .NET Core.\nFamiliaridad con bases de datos SQL y conceptos de modelado de datos.\nComprensión de principios de desarrollo de software y patrones de diseño.\nNivel avanzado de inglés.\nQué ofrecemos para que tu trabajo (y tu vida) sea más fácil:\nTrabajo 100% remoto: trabaja desde tu casa o donde quieras.\nCompensación en USD o en tu moneda local, como prefieras, muy por encima de la media del mercado.\nHardware y software.\nHorarios flexibles\nLicencias por mater/paternidad, vacaciones y días festivos nacionales pagos.\nAmbiente laboral multicultural e innovador, perfecto para hacer amigos, colaborar y aprender de las personas más talentosas del mundo.\nOportunidades de crecimiento y desarrollo profesional a través de mentorías y entrenamientos.\n¡Únete a nuestro equipo global!",
+      "score": 48,
+      "zone": "low",
+      "matched": [
+        "dotnet",
+        "csharp"
+      ],
+      "missing": [],
+      "reasons": [
+        "Coincidencia fuerte de stack: .NET, C#",
+        "Remoto pero restringido: Torreon Metropolitan Area",
         "La oferta trae pocos detalles técnicos"
       ],
       "market": "abroad"
@@ -21163,6 +21511,51 @@
         "Puesto remoto abierto al extranjero",
         "La oferta trae pocos detalles técnicos",
         "Falta: Google Cloud"
+      ],
+      "market": "abroad"
+    },
+    {
+      "id": "job-bb4816df",
+      "title": "Senior Software Engineer - Identity Graph",
+      "company": "Delinea",
+      "location": "Remote, USA",
+      "remote": true,
+      "work_mode": "remote",
+      "relocation": false,
+      "country": "US",
+      "salary": {
+        "min": 130000.0,
+        "max": 160000.0,
+        "currency": "USD",
+        "period": "yearly"
+      },
+      "url": "https://www.indeed.com/viewjob?jk=47501a98f9ed2d02",
+      "source": "indeed",
+      "attribution": null,
+      "posted_at": "2026-12-16",
+      "expires_at": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "description": "Location\n------------\nU.S. Remote\nEmployment Type\n-------------------\nFull time\nLocation Type\n-----------------\nRemote\nDepartment\n--------------\nEngineering\nCompensation\n----------------\nEstimated Base Salary $130K – $160K • Offers Equity • Offers Bonus\n*Compensation at Delinea*\n-----------------------------\nWe are committed to fair and equitable pay. Compensation for this role is typically within the posted range; however, actual pay may vary based on experience, skills, business needs, and location.\nWe consider the scope of the role, individual experience, and contribution when determining compensation.\nEligible team members may also participate in performance-based bonus plans or role-based incentive programs. Details will be shared during the hiring process.\nAbout Delinea:\nDelinea is the identity security platform that continuously controls what AI agents, humans and machines can do and for how long. It extends privileged access management from the point of access to the moment of action, using just-in-time authorization to reduce standing privilege across on-premises, multi-cloud and short-lived infrastructure, without adding friction for legitimate users. Delinea provides visibility across every identity type, scores the risk each one carries, and preserves the context behind access decisions, making them auditable and defensible. It supports both static and ephemeral access, letting teams apply Zero Standing Privilege where risk demands it without replacing existing infrastructure.\nSummary:\nThis role is on the Platform Graph team. We’re building a new, large-scale distributed graph data platform that maps how identities, accounts, and the resources they can access connect to one another, and makes those connections fast to query for the products that build on top of us.\nAs a Senior Software Engineer, you’ll help design and build the platform from the ground up: the graph data models and schemas, the distributed-systems decisions that have to hold up at hundreds of millions to billions of entities, and the cloud-native services and APIs that other teams query. You’ll work in C#/.NET on Microsoft Azure and deploy through Kubernetes. You’ll report to the team’s Engineering Manager.\nWhat You’ll Do:\nHelp design, build, test, and run the graph data platform and its supporting microservices in C#/.NET, in line with Delinea’s cloud and security architecture standards.\nBuild with AI every day. We’re an AI-first team: we lean on AI coding assistants and agents to design, write, and review code, and we expect everyone to keep getting sharper with them.\nDesign the graph data models and schemas, including node and edge types, traversal patterns, and query patterns, to answer security questions such as relationship mapping, access-path analysis, and impact analysis.\nValidate designs against scale and latency targets for systems containing hundreds of millions to billions of entities.\nBuild and evolve the API layer that other product teams query, keeping complexity behind clean, versioned REST and GraphQL contracts.\nWhat You’ll Need:\n5+ years of experience writing production software in C#/.NET, or a comparable backend language, and building microservices.\nPractical experience using AI coding tools such as Claude Code, GitHub Copilot, Cursor, or similar tools in production work, along with the judgment to use them effectively.\nExperience designing data models and schemas, with a solid understanding of query optimization and distributed-data consistency trade-offs.\nExperience building systems that run at large scale and an understanding of how connected, relationship-shaped data and graph traversals differ from traditional relational access patterns.\nExperience with relational and/or NoSQL databases such as Azure SQL, Cosmos DB, PostgreSQL, or MongoDB.\nStrong understanding of microservices and RESTful API design.\nExperience with Microsoft Azure, or another major cloud provider, as well as cloud-native deployments using Kubernetes and…",
+      "score": 45,
+      "zone": "low",
+      "matched": [
+        "azure",
+        "csharp",
+        "dotnet",
+        "graphql",
+        "microservices",
+        "postgresql",
+        "rest-api"
+      ],
+      "missing": [
+        "kubernetes",
+        "mongodb"
+      ],
+      "reasons": [
+        "Coincidencia parcial de stack: Azure, .NET, GraphQL, C#",
+        "Remoto pero restringido: Remote, USA",
+        "Falta: Kubernetes, MongoDB"
       ],
       "market": "abroad"
     },
@@ -24032,6 +24425,51 @@
       "market": "abroad"
     },
     {
+      "id": "job-bda146f6",
+      "title": "Manager, Software Engineering – Workload",
+      "company": "Delinea",
+      "location": "Remote, USA",
+      "remote": true,
+      "work_mode": "remote",
+      "relocation": false,
+      "country": "US",
+      "salary": {
+        "min": 160000.0,
+        "max": 178000.0,
+        "currency": "USD",
+        "period": "yearly"
+      },
+      "url": "https://www.indeed.com/viewjob?jk=e92f424388e8bdc1",
+      "source": "indeed",
+      "attribution": null,
+      "posted_at": "2026-12-16",
+      "expires_at": null,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-16",
+      "description": "Location\n------------\nU.S. Remote\nEmployment Type\n-------------------\nFull time\nLocation Type\n-----------------\nRemote\nDepartment\n--------------\nEngineering\nCompensation\n----------------\nEstimated Base Salary $160K – $178K • Offers Equity • Offers Bonus\n*Compensation at Delinea*\n-----------------------------\nWe are committed to fair and equitable pay. Compensation for this role is typically within the posted range; however, actual pay may vary based on experience, skills, business needs, and location.\nWe consider the scope of the role, individual experience, and contribution when determining compensation.\nEligible team members may also participate in performance-based bonus plans or role-based incentive programs. Details will be shared during the hiring process.\nAbout Delinea:\nDelinea is the identity security platform that continuously controls what AI agents, humans and machines can do and for how long. It extends privileged access management from the point of access to the moment of action, using just-in-time authorization to reduce standing privilege across on-premises, multi-cloud and short-lived infrastructure, without adding friction for legitimate users. Delinea provides visibility across every identity type, scores the risk each one carries, and preserves the context behind access decisions, making them auditable and defensible. It supports both static and ephemeral access, letting teams apply Zero Standing Privilege where risk demands it without replacing existing infrastructure.\nSummary:\nThis Engineering Manager will lead and help build out the development team for Delinea Workload Secrets Vault (https://docs.delinea.com/online-help/delinea-platform/workload-secrets/index.htm). You’ll take ownership of the new service and continue its expansion as part of the Workload Business Unit. You’ll lead a team that designs and delivers secure, scalable, cloud-native services in C# and .NET. The stack includes a modern web framework, NoSQL and caching data stores, message-based communication, containers on Kubernetes, infrastructure as code, automated testing, and strong security and observability practices. Security and scale are priorities to manage.\nLeadership Responsibilities:\nLead and grow a team of software engineers on the Workload Secrets Vault product, including hiring, coaching, and career development.\nTranslate product and engineering roadmaps into operational plans, and guide the team through execution and delivery.\nDetermine staffing and resourcing needs to meet project schedules and goals.\nPartner with peer engineering managers, product managers, architects, and other cross-functional stakeholders to align priorities and present results and recommendations.\nGuide the team using established engineering practices and department standards, recommending improvements where needed.\nEncourage modern AI SDLC working patterns with minimal process.\nWhat You’ll Do:\nManage the day-to-day work of the Workload Secrets Vault engineering team, balancing feature delivery and platform reliability.\nOwn delivery of the team’s microservices roadmap (C#/.NET, Kubernetes, Azure, Cosmos DB, Azure SQL, RabbitMQ), ensuring alignment with Delinea’s cloud and security architecture standards.\nConduct regular 1:1s, performance reviews, and career development planning for direct reports.\nOversee code and design reviews to maintain high standards for performance, security, and maintainability.\nGuide the team’s infrastructure automation practices (Terraform) and CI/CD pipeline standards (Azure DevOps), ensuring secure, reliable deployments.\nCollaborate with architects, product managers, and DevOps teams to define and prioritize the team’s roadmap, ensuring compliance with security and privacy requirements.\nChampion engineering best practices and mentorship, and foster a culture of continuous improvement across the team.\nWhat You’ll Need:\n2+ years of experience directly managing or leading software engineering teams, in addition to a strong…",
+      "score": 40,
+      "zone": "low",
+      "matched": [
+        "azure",
+        "azure-devops",
+        "ci-cd",
+        "csharp",
+        "dotnet",
+        "microservices"
+      ],
+      "missing": [
+        "kubernetes",
+        "rabbitmq",
+        "terraform"
+      ],
+      "reasons": [
+        "Coincidencia parcial de stack: Azure, .NET, Azure DevOps, CI/CD",
+        "Remoto pero restringido: Remote, USA",
+        "Falta: Kubernetes, RabbitMQ, Terraform"
+      ],
+      "market": "abroad"
+    },
+    {
       "id": "job-898ec2b8",
       "title": "Full Stack Developer (Angular + Java)",
       "company": "Stefanini Group",
@@ -24066,51 +24504,6 @@
         "Falta: Java, AWS"
       ],
       "market": "peru"
-    },
-    {
-      "id": "job-bda146f6",
-      "title": "Manager, Software Engineering – Workload",
-      "company": "Delinea",
-      "location": "Redwood City, CA, USA",
-      "remote": true,
-      "work_mode": "remote",
-      "relocation": false,
-      "country": "US",
-      "salary": {
-        "min": 160000.0,
-        "max": 178000.0,
-        "currency": "USD",
-        "period": "yearly"
-      },
-      "url": "https://www.indeed.com/viewjob?jk=225ad1366019a072",
-      "source": "indeed",
-      "attribution": null,
-      "posted_at": "2026-12-11",
-      "expires_at": null,
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-14",
-      "description": "About Delinea:\nDelinea is the identity security platform that continuously controls what AI agents, humans and machines can do and for how long. It extends privileged access management from the point of access to the moment of action, using just-in-time authorization to reduce standing privilege across on-premises, multi-cloud and short-lived infrastructure, without adding friction for legitimate users. Delinea provides visibility across every identity type, scores the risk each one carries, and preserves the context behind access decisions, making them auditable and defensible. It supports both static and ephemeral access, letting teams apply Zero Standing Privilege where risk demands it without replacing existing infrastructure.\nSummary:\nThis Engineering Manager will lead and help build out the development team for Delinea Workload Secrets Vault (https://docs.delinea.com/online-help/delinea-platform/workload-secrets/index.htm). You’ll take ownership of the new service and continue its expansion as part of the Workload Business Unit. You’ll lead a team that designs and delivers secure, scalable, cloud-native services in C# and .NET. The stack includes a modern web framework, NoSQL and caching data stores, message-based communication, containers on Kubernetes, infrastructure as code, automated testing, and strong security and observability practices. Security and scale are priorities to manage.\nLeadership Responsibilities:\nLead and grow a team of software engineers on the Workload Secrets Vault product, including hiring, coaching, and career development.\nTranslate product and engineering roadmaps into operational plans, and guide the team through execution and delivery.\nDetermine staffing and resourcing needs to meet project schedules and goals.\nPartner with peer engineering managers, product managers, architects, and other cross-functional stakeholders to align priorities and present results and recommendations.\nGuide the team using established engineering practices and department standards, recommending improvements where needed.\nEncourage modern AI SDLC working patterns with minimal process.\nWhat You’ll Do:\nManage the day-to-day work of the Workload Secrets Vault engineering team, balancing feature delivery and platform reliability.\nOwn delivery of the team’s microservices roadmap (C#/.NET, Kubernetes, Azure, Cosmos DB, Azure SQL, RabbitMQ), ensuring alignment with Delinea’s cloud and security architecture standards.\nConduct regular 1:1s, performance reviews, and career development planning for direct reports.\nOversee code and design reviews to maintain high standards for performance, security, and maintainability.\nGuide the team’s infrastructure automation practices (Terraform) and CI/CD pipeline standards (Azure DevOps), ensuring secure, reliable deployments.\nCollaborate with architects, product managers, and DevOps teams to define and prioritize the team’s roadmap, ensuring compliance with security and privacy requirements.\nChampion engineering best practices and mentorship, and foster a culture of continuous improvement across the team.\nWhat You’ll Need:\n2+ years of experience directly managing or leading software engineering teams, in addition to a strong hands-on engineering background.\nMinimum 5 years of professional software engineering experience, including work with C# .NET and microservices architectures.\nSolid grasp of the team’s data access technologies, including NoSQL (Azure Cosmos DB or similar) and relational databases (e.g., Azure SQL), sufficient to guide architectural decisions.\nWorking knowledge of Infrastructure as Code (Terraform) for Azure Cloud, sufficient to guide the team’s automation practices.\nDemonstrated ability to translate roadmaps into actionable plans, set priorities, and manage resourcing to meet deadlines.\nStrong understanding of cloud security principles, identity management, privileged access control, and policy-based authorization approaches (e.g., Cedar).\nWe’d Love to…",
-      "score": 40,
-      "zone": "low",
-      "matched": [
-        "azure",
-        "azure-devops",
-        "ci-cd",
-        "csharp",
-        "dotnet",
-        "microservices"
-      ],
-      "missing": [
-        "kubernetes",
-        "rabbitmq",
-        "terraform"
-      ],
-      "reasons": [
-        "Coincidencia parcial de stack: Azure, .NET, Azure DevOps, CI/CD",
-        "Remoto pero restringido: Redwood City, CA, USA",
-        "Falta: Kubernetes, RabbitMQ, Terraform"
-      ],
-      "market": "abroad"
     },
     {
       "id": "job-7ad79fde",
@@ -25156,6 +25549,78 @@
       "market": "abroad"
     },
     {
+      "id": "job-bfabd8af",
+      "title": ".NET Developer - Remote Work",
+      "company": "INDI Staffing Services",
+      "location": "Greater Belo Horizonte",
+      "remote": true,
+      "work_mode": "remote",
+      "relocation": false,
+      "country": null,
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4503088311",
+      "source": "linkedin",
+      "attribution": null,
+      "posted_at": "2026-12-16",
+      "expires_at": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "description": "",
+      "score": 38,
+      "zone": "low",
+      "matched": [
+        "dotnet"
+      ],
+      "missing": [],
+      "reasons": [
+        "Coincidencia fuerte de stack: .NET",
+        "Remoto pero restringido: Greater Belo Horizonte",
+        "La oferta trae pocos detalles técnicos"
+      ],
+      "market": "abroad"
+    },
+    {
+      "id": "job-2dabfa0b",
+      "title": "AI Solutions Architect",
+      "company": "XIT Solutions Inc.",
+      "location": "Remote, USA",
+      "remote": true,
+      "work_mode": "remote",
+      "relocation": false,
+      "country": "US",
+      "salary": {
+        "min": 129000.0,
+        "max": 156000.0,
+        "currency": "USD",
+        "period": "yearly"
+      },
+      "url": "https://www.indeed.com/viewjob?jk=9a0df6586730ff79",
+      "source": "indeed",
+      "attribution": null,
+      "posted_at": "2026-12-16",
+      "expires_at": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "description": "AI Solutions Architect\nRemote\nLong Term Contract\nRequired Skills:\n10+ years of overall IT experience, including 5+ years in solution architecture or comparable technical design leadership.\nProven experience designing enterprise full-stack applications, APIs, middleware, and backend systems.\nStrong hands-on experience with Microsoft Azure and cloud-native architectures, including secure integration and deployment patterns.\n5+ years of software development experience, with strong proficiency in at least one relevant language (e.g., Python or C#).\nPractical knowledge of Generative AI architectures, RAG, agent orchestration, and integration of AI capabilities into business workflows.\nExperience designing REST APIs and integrations with enterprise applications, data platforms, and third-party services.\nUnderstanding of microservices, API-first design, event-driven processing, SDLC, CI/CD, and DevOps.\nAbility to build technical POCs, review implementation designs, and guide engineering teams.\nKnowledge of AI security, data privacy, access controls, responsible AI, and production monitoring.\nPreferred:\nHands-on experience with Azure AI Foundry, Azure AI services, Azure AI Search, and/or Microsoft Copilot Studio.\nExperience integrating solutions with Microsoft Fabric, OneLake, EDH, and governed semantic models.\nProduction experience with RAG, vector search, AI evaluation, and agentic workflows.\nFamiliarity with MCP, A2A, and multi-agent interoperability patterns.\n2+ years of relevant Generative AI implementation experience.\nHealthcare payer or insurance industry experie\nEducation and Certifications:\nRequired - Bachelor of Science in Information Systems, Computer Science, Data Science, or related field\nPreferred – Certifications in Azure, AI/ML, or cloud architecture\nContinued education in AI, data platforms, or emerging technologies\nPay: $129,000.00 - $156,000.00 per year\nBenefits:\nFlexible schedule\nWork Location: Remote",
+      "score": 38,
+      "zone": "low",
+      "matched": [
+        "azure",
+        "ci-cd",
+        "csharp",
+        "microservices",
+        "python",
+        "rest-api"
+      ],
+      "missing": [],
+      "reasons": [
+        "Coincidencia fuerte de stack: Azure, CI/CD, Python, C#",
+        "Remoto pero restringido: Remote, USA",
+        "Pide 10+ años de experiencia"
+      ],
+      "market": "abroad"
+    },
+    {
       "id": "job-d1b000ba",
       "title": "Desarrollador Fullstack Java/Angular",
       "company": "Indra Group",
@@ -25213,7 +25678,7 @@
       "expires_at": null,
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "description": "About Kagi\nKagi is your companion for a better web. We're building a friendly internet where you can explore, learn, and interact with confidence - free from ads, tracking, and distractions. Kagi builds advanced, user-centric technology to empower you, not replace you. Our products include Kagi Search, Kagi Assistant, Kagi Mail, Kagi News, Kagi Summarizer, and Kagi Translate. Every product reflects our commitment to a surveillance-free internet, designed around the user.\nAbout the Platform Services Team\nThe Platform team is responsible for the foundational services that every Kagi product depends on, including identity, auth, billing, AI . We're building the internal substrate so the rest of Kagi can ship faster and with more confidence. The team is small and moves deliberately. We value correctness, good API contracts, and systems that hold up under pressure.\nThe Role / What You'll Do\nThis is a role for someone who thinks carefully about API contracts and service boundaries, can work with internal stakeholders to anticipate shared needs, and can execute independently through ambiguity. You will:\nBuild and maintain identity services: OIDC, user migration pipelines, SSO, MFA enforcement\nBuild and maintain billing services that support web and native applications correctly and at scale\nBuild compliance and trust tooling: harm reporting, regulatory tooling required to operate in the EU, UK, Australia, and other markets\nDefine internal platform APIs and service contracts that product teams can build reliably on top of\nContribute to developer tooling and open source scaffolding to improve engineering velocity across the organization\nBuild tooling that allow the business to understand user needs across the organization while respecting their privacy\nMust-Haves\n5+ years of backend or platform engineering experience in production environments\nExperience designing and operating distributed services with well-defined boundaries - you know how to split a monolith safely\nHigh-level and forward thinking operating mode - you build systems that scale over time, as well as with load\nStrong understanding of auth and identity systems: OIDC, OAuth 2.0, SSO, token validation, and the failure modes that come with them\nComfort with data migration at scale: you've moved users or records between systems without losing data or trust\nThe discipline to write internal services that others can depend on - good API design, useful error messages, clear documentation\nPlease mention the word RIGHTLY and tag RMjAuMTIwLjE4My4xOTA= when applying to show you read the job post completely (#RMjAuMTIwLjE4My4xOTA=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "description": "About Kagi\nKagi is your companion for a better web. We're building a friendly internet where you can explore, learn, and interact with confidence - free from ads, tracking, and distractions. Kagi builds advanced, user-centric technology to empower you, not replace you. Our products include Kagi Search, Kagi Assistant, Kagi Mail, Kagi News, Kagi Summarizer, and Kagi Translate. Every product reflects our commitment to a surveillance-free internet, designed around the user.\nAbout the Platform Services Team\nThe Platform team is responsible for the foundational services that every Kagi product depends on, including identity, auth, billing, AI . We're building the internal substrate so the rest of Kagi can ship faster and with more confidence. The team is small and moves deliberately. We value correctness, good API contracts, and systems that hold up under pressure.\nThe Role / What You'll Do\nThis is a role for someone who thinks carefully about API contracts and service boundaries, can work with internal stakeholders to anticipate shared needs, and can execute independently through ambiguity. You will:\nBuild and maintain identity services: OIDC, user migration pipelines, SSO, MFA enforcement\nBuild and maintain billing services that support web and native applications correctly and at scale\nBuild compliance and trust tooling: harm reporting, regulatory tooling required to operate in the EU, UK, Australia, and other markets\nDefine internal platform APIs and service contracts that product teams can build reliably on top of\nContribute to developer tooling and open source scaffolding to improve engineering velocity across the organization\nBuild tooling that allow the business to understand user needs across the organization while respecting their privacy\nMust-Haves\n5+ years of backend or platform engineering experience in production environments\nExperience designing and operating distributed services with well-defined boundaries - you know how to split a monolith safely\nHigh-level and forward thinking operating mode - you build systems that scale over time, as well as with load\nStrong understanding of auth and identity systems: OIDC, OAuth 2.0, SSO, token validation, and the failure modes that come with them\nComfort with data migration at scale: you've moved users or records between systems without losing data or trust\nThe discipline to write internal services that others can depend on - good API design, useful error messages, clear documentation\nPlease mention the word RIGHTLY and tag RMy40MS4yMTAuNzM= when applying to show you read the job post completely (#RMy40MS4yMTAuNzM=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "score": 38,
       "zone": "low",
       "matched": [
@@ -25973,6 +26438,59 @@
       "market": "abroad"
     },
     {
+      "id": "job-c94b774e",
+      "title": "Tech Lead Full-Stack Rails Engineer",
+      "company": "Mitre Media",
+      "location": "Remote (USA, Canada, USA timezones)",
+      "remote": true,
+      "work_mode": "remote",
+      "relocation": false,
+      "country": null,
+      "salary": {
+        "min": 170000.0,
+        "max": 200000.0,
+        "currency": "USD",
+        "period": "yearly"
+      },
+      "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
+      "source": "remotive",
+      "attribution": {
+        "name": "Remotive",
+        "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746"
+      },
+      "posted_at": "2026-12-14",
+      "expires_at": null,
+      "first_seen": "2026-11-17",
+      "last_seen": "2026-12-16",
+      "description": "About Mitre Media\nMitre Media is redefining FinTech with AI-driven tools that empower millions of investors. Our portfolio, including Dividend.com and MutualFunds.com, leverages LLMs to deliver novel data insights and visually rich user experiences. For over a decade, we’ve served individual investors, financial advisors, and top asset managers like BlackRock and Vanguard through our premium data, tools, and advertising solutions. Join our lean, entrepreneurial team to shape the future of AI-powered investing from your location ±3 hours from Eastern Time.\nOur users are deeply engaged, spending over 5 minutes per visit with a bounce rate below 10%, researching investments across hundreds of different categories. With 40 million brokerage accounts in the U.S., we take pride in building tools that make a real impact, fostering a culture of trust, innovation, and dynamism. If you’re passionate about financial technology and AI, we’d love to connect!\nAbout the Role\nAs a Full-Stack Rails Tech Lead, you’ll architect and implement LLM-powered web applications within our microservices-based Rails 8 platform. Reporting directly to our CTO, you’ll collaborate with a small, high-impact team to deliver user experiences across Dividend.com, MutualFunds.com and other brands within our portfolio. This role combines expert Ruby on Rails skills with AI integration expertise, requiring you to leverage LLMs in your development workflow, state management and user interactions.\nYou’ll work in a remote-first hybrid environment, which encourages in person collaboration, using ShapeUp to manage projects that trade-off on-time delivery for de-scoped outcomes. As a technical leader, you'll have a seat at the table shaping system architecture, implementing core features all while embracing an entrepreneurial mindset and a “get things done” mentality.\nResponsibilities\nArchitect and maintain Rails applications (Rails 8)\nIntegrate LLMs into our microservices architecture for state management and real-time user experiences.\nEnhance front-end experiences with Hotwire, StimulusJS, or React, ensuring seamless AI-driven interactions.\nOptimize LLM inference for low latency and cost, using caching and asynchronous processing.\nRequired Technical Skills\nBack-End\nRuby (5+ years, expert-level)\nRuby on Rails (Rails 6-8 preferred)\nPostgreSQL (or MySQL)\nElasticsearch\nRedis\nDocker\nFront-End\nStimulusJS or JavaScript ES6\nTailwind CSS\nHTML\nHTTP\nAI Integration\nExperience integrating AI/ML models (e.g., LLMs, NLP) with web applications\nFamiliarity with LLM frameworks (e.g., LangChain, Hugging Face) or APIs (e.g., xAI, Anthropic)\nNice-to-Have Technical Skills\nKubernetes for microservices orchestration\nReact for advanced front-end components\nGraph databases for complex financial data\nContributions to open-source RoR or AI projects\nRequired Soft Skills\nEntrepreneurial mindset with a passion for AI and FinTech\nNatural leader who mentors and inspires teammates\nProblem-solver with a “get things done” mentality\nExcellent communication, thriving in remote and cross-team collaboration\nAttention to detail, ensuring clean, maintainable code\nTeam player comfortable as an individual contributor\nWhy Join Us?\nImpactful Work: Build AI-powered tools that help millions of investors make informed decisions from data-driven insights.\nCutting-Edge Tech: Work with Rails 8, LLMs, and modern tools like Hotwire, Databricks, and xAI’s API in a microservices architecture.\nAutonomy and Influence: Collaborate directly with our CEO and CTO to shape our AI-driven platform, with freedom to innovate.\nCompetitive Compensation: $160,000–$200,000 CAD/USD (based on experience) and benefits.\nRemote Flexibility: Remote-first (±3 hours from ET) with hybrid in office collaboration in Toronto or NYC\nGrowth Opportunities: Budget for AI and Rails conferences (e.g., NeurIPS, RailsConf), plus access to cutting-edge AI tools for experimentation.\nDynamic Culture: Join a small, no-ego team passionate about trust,…",
+      "score": 37,
+      "zone": "low",
+      "matched": [
+        "llm",
+        "microservices",
+        "react",
+        "css",
+        "docker",
+        "html",
+        "javascript",
+        "postgresql",
+        "tailwind"
+      ],
+      "missing": [
+        "ruby",
+        "elasticsearch",
+        "kubernetes",
+        "mysql",
+        "redis"
+      ],
+      "reasons": [
+        "Coincidencia parcial de stack: LLMs, React, Microservices, CSS",
+        "Puesto remoto abierto al extranjero",
+        "Falta: Ruby, Elasticsearch, Kubernetes"
+      ],
+      "market": "abroad"
+    },
+    {
       "id": "job-119fc67d",
       "title": "Senior Product Security Engineer",
       "company": "Virtuous Software",
@@ -26256,55 +26774,51 @@
       "market": "abroad"
     },
     {
-      "id": "job-c94b774e",
-      "title": "Tech Lead Full-Stack Rails Engineer",
-      "company": "Mitre Media",
-      "location": "Remote (USA, Canada, USA timezones)",
+      "id": "job-9509754d",
+      "title": "Senior Software Engineer – Workload Secrets Vault",
+      "company": "Delinea",
+      "location": "Remote, USA",
       "remote": true,
       "work_mode": "remote",
       "relocation": false,
-      "country": null,
+      "country": "US",
       "salary": {
-        "min": 170000.0,
-        "max": 200000.0,
+        "min": 140000.0,
+        "max": 160000.0,
         "currency": "USD",
         "period": "yearly"
       },
-      "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
-      "source": "remotive",
-      "attribution": {
-        "name": "Remotive",
-        "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746"
-      },
-      "posted_at": "2026-11-14",
+      "url": "https://www.indeed.com/viewjob?jk=c1ba4a0d688bea5a",
+      "source": "indeed",
+      "attribution": null,
+      "posted_at": "2026-12-16",
       "expires_at": null,
-      "first_seen": "2026-11-17",
-      "last_seen": "2026-12-15",
-      "description": "About Mitre Media\nMitre Media is redefining FinTech with AI-driven tools that empower millions of investors. Our portfolio, including Dividend.com and MutualFunds.com, leverages LLMs to deliver novel data insights and visually rich user experiences. For over a decade, we’ve served individual investors, financial advisors, and top asset managers like BlackRock and Vanguard through our premium data, tools, and advertising solutions. Join our lean, entrepreneurial team to shape the future of AI-powered investing from your location ±3 hours from Eastern Time.\nOur users are deeply engaged, spending over 5 minutes per visit with a bounce rate below 10%, researching investments across hundreds of different categories. With 40 million brokerage accounts in the U.S., we take pride in building tools that make a real impact, fostering a culture of trust, innovation, and dynamism. If you’re passionate about financial technology and AI, we’d love to connect!\nAbout the Role\nAs a Full-Stack Rails Tech Lead, you’ll architect and implement LLM-powered web applications within our microservices-based Rails 8 platform. Reporting directly to our CTO, you’ll collaborate with a small, high-impact team to deliver user experiences across Dividend.com, MutualFunds.com and other brands within our portfolio. This role combines expert Ruby on Rails skills with AI integration expertise, requiring you to leverage LLMs in your development workflow, state management and user interactions.\nYou’ll work in a remote-first hybrid environment, which encourages in person collaboration, using ShapeUp to manage projects that trade-off on-time delivery for de-scoped outcomes. As a technical leader, you'll have a seat at the table shaping system architecture, implementing core features all while embracing an entrepreneurial mindset and a “get things done” mentality.\nResponsibilities\nArchitect and maintain Rails applications (Rails 8)\nIntegrate LLMs into our microservices architecture for state management and real-time user experiences.\nEnhance front-end experiences with Hotwire, StimulusJS, or React, ensuring seamless AI-driven interactions.\nOptimize LLM inference for low latency and cost, using caching and asynchronous processing.\nRequired Technical Skills\nBack-End\nRuby (5+ years, expert-level)\nRuby on Rails (Rails 6-8 preferred)\nPostgreSQL (or MySQL)\nElasticsearch\nRedis\nDocker\nFront-End\nStimulusJS or JavaScript ES6\nTailwind CSS\nHTML\nHTTP\nAI Integration\nExperience integrating AI/ML models (e.g., LLMs, NLP) with web applications\nFamiliarity with LLM frameworks (e.g., LangChain, Hugging Face) or APIs (e.g., xAI, Anthropic)\nNice-to-Have Technical Skills\nKubernetes for microservices orchestration\nReact for advanced front-end components\nGraph databases for complex financial data\nContributions to open-source RoR or AI projects\nRequired Soft Skills\nEntrepreneurial mindset with a passion for AI and FinTech\nNatural leader who mentors and inspires teammates\nProblem-solver with a “get things done” mentality\nExcellent communication, thriving in remote and cross-team collaboration\nAttention to detail, ensuring clean, maintainable code\nTeam player comfortable as an individual contributor\nWhy Join Us?\nImpactful Work: Build AI-powered tools that help millions of investors make informed decisions from data-driven insights.\nCutting-Edge Tech: Work with Rails 8, LLMs, and modern tools like Hotwire, Databricks, and xAI’s API in a microservices architecture.\nAutonomy and Influence: Collaborate directly with our CEO and CTO to shape our AI-driven platform, with freedom to innovate.\nCompetitive Compensation: $160,000–$200,000 CAD/USD (based on experience) and benefits.\nRemote Flexibility: Remote-first (±3 hours from ET) with hybrid in office collaboration in Toronto or NYC\nGrowth Opportunities: Budget for AI and Rails conferences (e.g., NeurIPS, RailsConf), plus access to cutting-edge AI tools for experimentation.\nDynamic Culture: Join a small, no-ego team passionate about trust,…",
-      "score": 37,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "description": "Location\n------------\nU.S. Remote\nEmployment Type\n-------------------\nFull time\nLocation Type\n-----------------\nRemote\nDepartment\n--------------\nEngineering\nCompensation\n----------------\nEstimated Base Salary $140K – $160K • Offers Equity • Offers Bonus\n*Compensation at Delinea*\n-----------------------------\nWe are committed to fair and equitable pay. Compensation for this role is typically within the posted range; however, actual pay may vary based on experience, skills, business needs, and location.\nWe consider the scope of the role, individual experience, and contribution when determining compensation.\nEligible team members may also participate in performance-based bonus plans or role-based incentive programs. Details will be shared during the hiring process.\nAbout Delinea:\nDelinea is the identity security platform that continuously controls what AI agents, humans and machines can do and for how long. It extends privileged access management from the point of access to the moment of action, using just-in-time authorization to reduce standing privilege across on-premises, multi-cloud and short-lived infrastructure, without adding friction for legitimate users. Delinea provides visibility across every identity type, scores the risk each one carries, and preserves the context behind access decisions, making them auditable and defensible. It supports both static and ephemeral access, letting teams apply Zero Standing Privilege where risk demands it without replacing existing infrastructure.\nSummary\nJoin the Workload Secrets Vault engineering team within Delinea’s Workload business unit. As a Senior Software Engineer, you will help expand and maintain the service, designing and delivering secure, scalable, cloud-native microservices using C# and .NET 10 with ASP.NET Core. The stack includes Azure, Kubernetes, Cosmos DB, Redis, RabbitMQ, Dapr, infrastructure as code, automated testing, and security and observability practices.\nYou will report to the Workload Secrets Vault Engineering Manager and partner with engineers, architects, product managers, and DevOps teams to deliver features while supporting the security, reliability, and scale of the service.\nWhat You’ll Do:\nDesign, develop, test, and maintain secure, scalable C#/.NET microservices and distributed systems in alignment with Delinea’s cloud and security architecture standards.\nBuild and optimize data access using Azure Cosmos DB and Azure SQL, and implement Redis caching and RabbitMQ-based messaging to support reliable service operations.\nBuild cloud and database credential integrations and generated SDKs for .NET, Go, Java, and Python.\nDevelop and operate containerized services on Kubernetes in Azure, addressing performance, reliability, security, and scalability throughout the service lifecycle.\nUse Terraform to automate the provisioning and lifecycle management of Azure infrastructure, following established infrastructure-as-code practices.\nDevelop and maintain Azure DevOps CI/CD pipelines and automated tests to support secure, reliable deployments using Argo canaries.\nCollaborate with architects, product managers, and DevOps teams to refine technical designs and priorities, deliver roadmap commitments, and address security and privacy requirements.\nConduct code and design reviews, troubleshoot production issues, and use observability practices to improve performance, security, and maintainability.\nProvide technical mentorship to engineering peers and contribute to continuous improvement, including thoughtful use of modern AI-assisted software development practices.\nWhat You’ll Need:\nMinimum of 5 years of professional software engineering experience, including hands-on development with C#/.NET and microservices architectures.\nExperience designing and developing data access using NoSQL databases such as Azure Cosmos DB and relational databases such as Azure SQL.\nExperience building distributed systems that use message-based communication, such as RabbitMQ, and caching…",
+      "score": 36,
       "zone": "low",
       "matched": [
-        "llm",
+        "aspnet-core",
+        "azure",
+        "azure-devops",
+        "ci-cd",
+        "csharp",
+        "dotnet",
         "microservices",
-        "react",
-        "css",
-        "docker",
-        "html",
-        "javascript",
-        "postgresql",
-        "tailwind"
+        "python"
       ],
       "missing": [
-        "ruby",
-        "elasticsearch",
+        "java",
         "kubernetes",
-        "mysql",
-        "redis"
+        "rabbitmq",
+        "redis",
+        "terraform"
       ],
       "reasons": [
-        "Coincidencia parcial de stack: LLMs, React, Microservices, CSS",
-        "Puesto remoto abierto al extranjero",
-        "Falta: Ruby, Elasticsearch, Kubernetes"
+        "Coincidencia parcial de stack: Azure, .NET, Azure DevOps, CI/CD",
+        "Remoto pero restringido: Remote, USA",
+        "Falta: Java, Kubernetes, RabbitMQ"
       ],
       "market": "abroad"
     },
