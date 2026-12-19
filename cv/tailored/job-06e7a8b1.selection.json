@@ -1,0 +1,50 @@
+{
+  "job_id": "job-06e7a8b1",
+  "summary": "Full stack software developer building features end to end with C#/.NET, ASP.NET Core, Entity Framework Core and SQL Server on the backend and Angular with TypeScript on the frontend. Recently built a B2B operations platform pilot on .NET 10 and Angular 22, including an AI assistant on Azure OpenAI with function calling, citation grounding and user-confirmed actions. Delivers on Azure with Azure DevOps and GitHub Actions CI/CD pipelines. Designs AI-assisted development workflows with human review and automated tests.",
+  "experience": {
+    "bertoni-solutions": [
+      { "ids": ["nexo-b2b-platform"] },
+      { "ids": ["nexo-ai-assistant"] },
+      { "ids": ["boyles-model-evaluation"] },
+      { "ids": ["proquinorte-search-microservice"] },
+      { "ids": ["globalcertifica-oauth-onboarding"] },
+      { "ids": ["nexo-modular-monolith"] },
+      { "ids": ["proquinorte-azure-pipelines"] }
+    ],
+    "freelance-ecommerce": [
+      { "ids": ["pulso-infra-cicd"] },
+      { "ids": ["pulso-headless-ecommerce"] }
+    ],
+    "cloud-store": [
+      { "ids": ["cloudstore-invoicing-app"] },
+      { "ids": ["cloudstore-bsale-integration"] }
+    ],
+    "komatsu-mitsui": [
+      { "ids": ["komatsu-react-migration"] },
+      { "ids": ["komatsu-power-apps-migration"] }
+    ],
+    "maquinarias-glory": [
+      { "ids": ["glory-react-quotations"] }
+    ]
+  },
+  "projects": {
+    "personal-finance-app": [
+      { "ids": ["pfa-natural-language-expenses"] },
+      { "ids": ["pfa-nextjs-stack"] }
+    ]
+  },
+  "education": {
+    "unmsm": [
+      { "ids": ["unmsm-top-10"] }
+    ]
+  },
+  "skills": [
+    { "label": "Backend", "details": ["C#", ".NET", "ASP.NET Core", "Entity Framework Core", "REST APIs and integrations"] },
+    { "label": "Frontend", "details": ["Angular", "TypeScript", "JavaScript", "React", "Next.js", "HTML", "CSS"] },
+    { "label": "Data", "details": ["SQL Server", "PostgreSQL", "SQLite", "relational data modeling"] },
+    { "label": "Cloud and delivery", "details": ["Azure", "Azure DevOps", "GitHub Actions", "CI/CD", "Git", "Bicep", "Docker"] },
+    { "label": "Quality", "details": ["xUnit", "Vitest", "Playwright", "Testcontainers", "code reviews", "Clean Architecture"] },
+    { "label": "AI-assisted development", "details": ["Claude Code", "Codex", "agent workflows", "specification-driven development"] },
+    { "label": "Languages", "details": ["Spanish - Native", "English - B2"] }
+  ]
+}

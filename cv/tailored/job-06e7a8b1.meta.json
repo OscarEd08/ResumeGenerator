@@ -1,0 +1,27 @@
+{
+  "id": "job-06e7a8b1",
+  "file_name": "Oscar_Pairazaman_CV_Motorola-Solutions.pdf",
+  "title": "Senior Full Stack Software Engineer (C#/.NET and Angular)",
+  "company": "Motorola Solutions",
+  "market": "abroad",
+  "language": "en",
+  "generated_at": "2026-12-19",
+  "pages": 2,
+  "covered": [
+    "angular",
+    "csharp",
+    "dotnet",
+    "aspnet-core",
+    "azure",
+    "azure-devops",
+    "ci-cd",
+    "entity-framework",
+    "git",
+    "github-actions",
+    "llm",
+    "rest-api",
+    "sql-server",
+    "typescript"
+  ],
+  "missing": []
+}
